@@ -1,0 +1,212 @@
+
+fightBank
+{
+	name "MNIS_MC5A_0_Cocos_Failure";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_MC5A_0_Cocos_Failure";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_MC5A_0_Cocos_Failure_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "FM";
+				TemplateName "CharTemp_FM_Coco";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_Columbia02";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 12;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 134;
+				FadeInFrames 15;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug1";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Thug1";
+				IsSecondaryWeapon 0;
+				FrameBegin 112;
+				FrameEnd 113;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "FM";
+				EffectType "Headshot";
+				JointName "head";
+				SourceCharacterName "Thug1";
+				FrameBegin 113;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "FM";
+
+				Position
+				{
+					x 1454.49;
+					y 8.15989;
+					z 73.351;
+				};
+				Facing 70.4041;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x 1454.4;
+					y 8.15989;
+					z 73.1933;
+				};
+				Facing 70.4041;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_MC5A_0_Cocos_Failure_Thug1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "FM";
+				AnimationName "MNIS_MC5A_0_Cocos_Failure_FM";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "FM";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

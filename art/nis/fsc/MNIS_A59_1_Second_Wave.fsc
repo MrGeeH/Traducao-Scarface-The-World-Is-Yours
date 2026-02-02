@@ -1,0 +1,289 @@
+
+fightBank
+{
+	name "MNIS_A59_1_Second_Wave";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_A59_1_Second_Wave";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_A59_1_Second_Wave_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug2";
+				TemplateName "CharTemp_Columbia02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug3";
+				TemplateName "CharTemp_Columbia03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Bitch";
+				TemplateName "CharTemp_Hoe03";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 18;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 210;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Bitch";
+
+				Position
+				{
+					x -4134.37;
+					y 7.34002;
+					z -8803.61;
+				};
+				Facing 54.9625;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x -4136.1;
+					y 7.34002;
+					z -8801.81;
+				};
+				Facing 54.9625;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug2";
+
+				Position
+				{
+					x -4132.42;
+					y 7.34002;
+					z -8799.15;
+				};
+				Facing 54.9625;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug3";
+
+				Position
+				{
+					x -4121.33;
+					y 7.34002;
+					z -8789.86;
+				};
+				Facing 54.9625;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_A59_1_Second_Wave_Thug1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug2";
+				AnimationName "MNIS_A59_1_Second_Wave_Thug2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug3";
+				AnimationName "MNIS_A59_1_Second_Wave_Thug3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Bitch";
+				AnimationName "MNIS_A59_1_Second_Wave_Bitch";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug1";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug2";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug3";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 40;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_A59_1_Second_Wave_01^, 0, 1500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 120;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_A59_1_Second_Wave_02^, 0, 2100 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 6;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Bitch";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

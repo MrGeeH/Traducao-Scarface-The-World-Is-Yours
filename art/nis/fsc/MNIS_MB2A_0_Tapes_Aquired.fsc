@@ -1,0 +1,280 @@
+
+fightBank
+{
+	name "MNIS_MB2A_0_Tapes_Aquired";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_MB2A_0_Tapes_Aquired";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_MB2A_0_Tapes_Aquired_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC";
+				TemplateName "CharTemp_SS04";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 20;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1316;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "Tapes";
+				CompositeDrawableName "Tape_Group";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "Tapes";
+				AnimationName "MNIS_MB2A_0_Tapes_Aquired_Tapes";
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z -1.4454;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC";
+
+				Position
+				{
+					x -0.0389721;
+					y 0;
+					z 1.10955;
+				};
+				Facing -8.3877;
+				Clut -1;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "NPC";
+				JointName "";
+				Damage 0.25;
+				FrameBegin 590;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "NPC";
+				JointName "";
+				Damage 0.5;
+				FrameBegin 930;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_MB2A_0_Tapes_Aquired_Tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_MNIS_MB2A_0_Tapes_Aquired_Tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC";
+				AnimationName "MNIS_MB2A_0_Tapes_Aquired_NPC";
+			};
+
+			NISFade
+			{
+				FrameBegin 708;
+				FadeInFrames 30;
+				DurationFrames 92;
+				FadeOutFrames 5;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "";
+				FrameBegin 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 354;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MB2A_0_Tapes_Aquired_01^, 0, 4500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 843;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MB2A_0_Tapes_Aquired_04^, 0, 2000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 924;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MB2A_0_Tapes_Aquired_05^, 0, 14500 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 2;
+					y 0;
+					z 0;
+				};
+				Facing -90;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

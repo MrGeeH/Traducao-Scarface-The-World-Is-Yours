@@ -1,0 +1,267 @@
+
+fightBank
+{
+	name "MNIS_S01_3_Tiger_Attack";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S01_3_Tiger_Attack";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S01_3_Tiger_Attack_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Tiger";
+				TemplateName "CharTemp_Tiger";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC";
+				TemplateName "CharTemp_Columbia02";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 19;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 10;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 265;
+				FadeInFrames 15;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "BloodSmear";
+				CompositeDrawableName "blood_smear";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "BloodSmear";
+				AnimationName "bloodSmear";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "NPC";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Tiger";
+
+				Position
+				{
+					x -2163.3;
+					y 8.63401;
+					z -1770.01;
+				};
+				Facing 177.298;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC";
+
+				Position
+				{
+					x -2163.17;
+					y 8.63401;
+					z -1766.28;
+				};
+				Facing 20.7716;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC";
+				AnimationName "MNIS_S01_3_Tiger_Attack_NPC";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Tiger";
+				AnimationName "MNIS_S01_3_Tiger_Attack_TGR";
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "NPC";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "Tiger";
+				FrameBegin 50;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "NPC";
+				EffectType "ShotEffectLight";
+				JointName "Shoulder_L";
+				SourceCharacterName "Tiger";
+				FrameBegin 84;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "NPC";
+				EffectType "GoreBloodExplosion";
+				JointName "Neck";
+				SourceCharacterName "Tiger";
+				FrameBegin 143;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "NPC";
+				JointName "head";
+				Damage 1;
+				FrameBegin 53;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "NPC";
+				JointName "spine_2";
+				Damage 0.75;
+				FrameBegin 53;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "NPC";
+				JointName "spine_2";
+				Damage 1;
+				FrameBegin 84;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "NPC";
+				EffectType "BloodPool";
+				JointName "";
+				SourceCharacterName "Tiger";
+				FrameBegin 120;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_MNIS_S01_3_Tiger_Attack";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Tiger";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_MNIS_S01_3_Tiger_Attack";
+			};
+		};
+	};
+};

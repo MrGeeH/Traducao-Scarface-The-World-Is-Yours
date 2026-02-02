@@ -1,0 +1,152 @@
+
+fightBank
+{
+	name "MNIS_TUT_Intro_Cam";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_TUT_Intro_Cam";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 1;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_TUT_Intro_Cam_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 8;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 210;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 45;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_INTRONIS1, ^[T01_NISCUBA1976]^ );";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -9372.67;
+					y 1.99691;
+					z -8068.25;
+				};
+				Facing -30.1543;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_TUT_Intro_Cam_Tony";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 1;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

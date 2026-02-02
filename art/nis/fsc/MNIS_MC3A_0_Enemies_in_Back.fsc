@@ -1,0 +1,260 @@
+
+fightBank
+{
+	name "MNIS_MC3A_0_Enemies_in_Back";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_MC3A_0_Enemies_in_Back";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_MC3A_0_Enemies_in_Back_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop1";
+				TemplateName "CharTemp_Miami_Cop01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop2";
+				TemplateName "CharTemp_BC_Male03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop3";
+				TemplateName "CharTemp_CT_Male02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop4";
+				TemplateName "CharTemp_CT_Male01";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 15;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop1";
+
+				Position
+				{
+					x 1152.78;
+					y 8.13907;
+					z -255.089;
+				};
+				Facing 97.9104;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop2";
+
+				Position
+				{
+					x 1155.93;
+					y 8.12423;
+					z -254.226;
+				};
+				Facing -21.571;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop3";
+
+				Position
+				{
+					x 1154.79;
+					y 8.12427;
+					z -255.953;
+				};
+				Facing -88.9711;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop4";
+
+				Position
+				{
+					x 1157.3;
+					y 8.12816;
+					z -255.717;
+				};
+				Facing 58.0711;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Cop2";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 87;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Cop3";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 75;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Cop4";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 98;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop1";
+				AnimationName "MNIS_MC3A_0_Enemies_in_Back_Cop1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop2";
+				AnimationName "MNIS_MC3A_0_Enemies_in_Back_Cop2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop3";
+				AnimationName "MNIS_MC3A_0_Enemies_in_Back_Cop3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop4";
+				AnimationName "MNIS_MC3A_0_Enemies_in_Back_Cop4";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop4";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

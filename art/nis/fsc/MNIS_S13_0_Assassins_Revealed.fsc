@@ -1,0 +1,260 @@
+
+fightBank
+{
+	name "MNIS_S13_0_Assassins_Revealed";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S13_0_Assassins_Revealed";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S13_0_Assassins_Revealed_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_BC_Male01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug2";
+				TemplateName "CharTemp_BC_Male02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Doorman";
+				TemplateName "CharTemp_BC_Male03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Waitress";
+				TemplateName "CharTemp_BC_Female01";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 15;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Waitress";
+
+				Position
+				{
+					x -1815.98;
+					y 5.00197;
+					z 9.80555;
+				};
+				Facing -177.022;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x -1815.17;
+					y 4.63919;
+					z 16.5957;
+				};
+				Facing 89.133;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Doorman";
+
+				Position
+				{
+					x -1828.79;
+					y 5.66491;
+					z 2.76738;
+				};
+				Facing 32.4624;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug2";
+
+				Position
+				{
+					x -1820.5;
+					y 4.23146;
+					z 20.5891;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug1";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 50;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug2";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 140;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Waitress";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 211;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_S13_0_Assassins_Revealed_Thug1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug2";
+				AnimationName "MNIS_S13_0_Assassins_Revealed_Thug2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Waitress";
+				AnimationName "MNIS_S13_0_Assassins_Revealed_Waitress";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Doorman";
+				AnimationName "MNIS_S13_0_Assassins_Revealed_Doorman";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Waitress";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Doorman";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

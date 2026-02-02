@@ -1,0 +1,202 @@
+
+fightBank
+{
+	name "MNIS_S09_2_Snipers_Setup";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S09_2_Snipers_Setup";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S09_2_Snipers_Setup_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "ThugL";
+				TemplateName "CharTemp_N_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "ThugR";
+				TemplateName "CharTemp_N_Henchman02";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 11;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 200;
+				FadeInFrames 15;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "ThugL";
+
+				Position
+				{
+					x -3731.34;
+					y 22.8822;
+					z -8187.13;
+				};
+				Facing 120.861;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "ThugR";
+
+				Position
+				{
+					x -3732.72;
+					y 22.8825;
+					z -8188.87;
+				};
+				Facing 154.796;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "ThugL";
+				WeaponTemplateName "WeaponTemplateSniper";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "ThugR";
+				WeaponTemplateName "WeaponTemplateSniper";
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "ThugL";
+				AnimationName "MNIS_S09_2_Snipers_Setup_ThugL";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "ThugR";
+				AnimationName "MNIS_S09_2_Snipers_Setup_ThugR";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "ThugL";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "ThugR";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

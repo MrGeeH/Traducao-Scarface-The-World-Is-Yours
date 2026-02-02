@@ -1,0 +1,214 @@
+
+fightBank
+{
+	name "MNIS_AMB_Tony_Dies_by_Shark";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_AMB_Tony_Dies_by_Shark";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_AMB_Tony_Dies_by_Shark_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Shark";
+				TemplateName "CharTemp_Shark";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 12;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 80;
+				FadeInFrames 15;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Splash";
+				StatePropTemplateName "AmbientFX_MNIS_Splash";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 30;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Splash";
+				StateName "idle";
+				FrameBegin 30;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Shark";
+
+				Position
+				{
+					x 3;
+					y -4;
+					z 0;
+				};
+				Facing 90;
+				Clut -1;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "MainCharacter";
+				EffectType "GoreBloodExplosion";
+				JointName "spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 57;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_AMB_Tony_Dies_by_Shark_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Shark";
+				AnimationName "MNIS_AMB_Tony_Dies_by_Shark_Shark";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Shark";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

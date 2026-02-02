@@ -1,0 +1,447 @@
+
+fightBank
+{
+	name "MNIS_MC4A_0_Robbers_Getting_Away";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_MC4A_0_Robbers_Getting_Away";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 10;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_MC4A_0_Robbers_Getting_Away_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Cab";
+				TemplateName "CaballoTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Fel";
+				TemplateName "FelliniTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Gpv";
+				TemplateName "Gpv_offroadTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "FelD";
+				TemplateName "CharTemp_G_Henchman02";
+			};
+
+			NISResourceLoader
+			{
+				Name "FelP";
+				TemplateName "CharTemp_G_Henchman03";
+			};
+
+			NISResourceLoader
+			{
+				Name "CabD";
+				TemplateName "CharTemp_G_Henchman04";
+			};
+
+			NISResourceLoader
+			{
+				Name "CabP";
+				TemplateName "CharTemp_G_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "GpvD";
+				TemplateName "CharTemp_G_Henchman08";
+			};
+
+			NISResourceLoader
+			{
+				Name "GpvP";
+				TemplateName "CharTemp_G_Henchman07";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 29;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 210;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Fel";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Gpv";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Cab";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Fel";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Cab";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Gpv";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Cab";
+				AnimationName "MNIS_MC4A_0_Robbers_Getting_Away_Cab";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Fel";
+				AnimationName "MNIS_MC4A_0_Robbers_Getting_Away_Fel";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Gpv";
+				AnimationName "MNIS_MC4A_0_Robbers_Getting_Away_Gpv";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "CabD";
+
+				Position
+				{
+					x 1211.26;
+					y 7.04984;
+					z -79.247;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "CabP";
+
+				Position
+				{
+					x 1184.54;
+					y 10.4485;
+					z -78.2116;
+				};
+				Facing -101.563;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "FelP";
+
+				Position
+				{
+					x 1182.59;
+					y 10.4485;
+					z -77.738;
+				};
+				Facing -130.788;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "FelD";
+
+				Position
+				{
+					x 1211.32;
+					y 6.46348;
+					z -69.8265;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "GpvP";
+
+				Position
+				{
+					x 1184.2;
+					y 10.4485;
+					z -77.9597;
+				};
+				Facing -59.3501;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "GpvD";
+
+				Position
+				{
+					x 1211.29;
+					y 7.5155;
+					z -74.4975;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "FelD";
+				AnimationName "MNIS_MC4A_0_Robbers_Getting_Away_FelD";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "FelP";
+				AnimationName "MNIS_MC4A_0_Robbers_Getting_Away_FelP";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "CabD";
+				AnimationName "MNIS_MC4A_0_Robbers_Getting_Away_CabD";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "CabP";
+				AnimationName "MNIS_MC4A_0_Robbers_Getting_Away_CabP";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "GpvD";
+				AnimationName "MNIS_MC4A_0_Robbers_Getting_Away_GpvD";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "GpvP";
+				AnimationName "MNIS_MC4A_0_Robbers_Getting_Away_GpvP";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "FelP";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "GpvP";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "CabP";
+				WeaponTemplateName "WeaponTemplateMac10";
+				FrameBegin 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 10;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "CabD";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "CabP";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "GpvD";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "GpvP";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "FelD";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "FelP";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Fel";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Gpv";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Cab";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

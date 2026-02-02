@@ -1,0 +1,315 @@
+
+fightBank
+{
+	name "NIS_128_sheffields_betrayal";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_128_sheffields_betrayal";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis02";
+				CameraAnimationName "CAM_NIS_128_sheffields_betrayal_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "pablo";
+				TemplateName "CharTemp_pablo";
+			};
+
+			NISResourceLoader
+			{
+				Name "bg";
+				TemplateName "CharTemp_G_Henchman03";
+			};
+
+			NISResourceLoader
+			{
+				Name "santamonica";
+				TemplateName "SantaMonicaTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 23;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISStatePropState
+			{
+				StatePropName "NISGarageDoor";
+				StateName "opening";
+				FrameBegin 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "santamonica";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "pablo";
+				newModel "pablonisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 31.1887;
+					y 3.54631;
+					z 268.205;
+				};
+				Facing -79.7391;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "pablo";
+
+				Position
+				{
+					x 31.2356;
+					y 3.49786;
+					z 269.329;
+				};
+				Facing -73.1753;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "bg";
+
+				Position
+				{
+					x 0.713153;
+					y 0.0478669;
+					z 1.14004;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "santamonica";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_128_sheffields_betrayal_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "pablo";
+				AnimationName "NIS_128_sheffields_betrayal_pablo";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "bg";
+				AnimationName "NIS_128_sheffields_betrayal_bg";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "santamonica";
+				AnimationName "NIS_128_sheffields_betrayal_santamonica";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_128_sheffields_betrayal_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "pablo";
+				AnimationName "EXP_pablonis_Face";
+				MixerModelName "pablonis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 700;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_128_sheffields_betrayal";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 67.5;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_129_sheffield_betrayal_01^, 0, 1100 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 105;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_129_sheffield_betrayal_02^, 0, 7000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 382;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_129_sheffield_betrayal_03^, 0, 3750 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 517;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_129_sheffield_betrayal_04^, 0, 5750 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 6;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "pablo";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "bg";
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "santamonica";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_128_sheffields_betrayal";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

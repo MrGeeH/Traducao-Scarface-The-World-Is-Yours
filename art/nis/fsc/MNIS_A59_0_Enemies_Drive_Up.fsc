@@ -1,0 +1,328 @@
+
+fightBank
+{
+	name "MNIS_A59_0_Enemies_Drive_Up";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_A59_0_Enemies_Drive_Up";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 6;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_A59_0_Enemies_Drive_Up_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Car";
+				TemplateName "SantaMonicaConvTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug2";
+				TemplateName "CharTemp_Columbia02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug3";
+				TemplateName "CharTemp_Columbia03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug4";
+				TemplateName "CharTemp_Columbia04";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 21;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 150;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car";
+				AnimationName "PTRN_MNIS_A59_0_Enemies_Drive_Up_Car";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x -4045.43;
+					y 5.78402;
+					z -8757.4;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug2";
+
+				Position
+				{
+					x -4045.21;
+					y 5.7806;
+					z -8757.1;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug3";
+
+				Position
+				{
+					x -4044.96;
+					y 5.82136;
+					z -8757.94;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug4";
+
+				Position
+				{
+					x -4044.44;
+					y 5.83228;
+					z -8757.71;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_A59_0_Enemies_Drive_Up_Thug1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug2";
+				AnimationName "MNIS_A59_0_Enemies_Drive_Up_Thug2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug3";
+				AnimationName "MNIS_A59_0_Enemies_Drive_Up_Thug3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug4";
+				AnimationName "MNIS_A59_0_Enemies_Drive_Up_Thug4";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug1";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug2";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug3";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug4";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 125;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_A59_0_Enemies_Drive_Up_01^, 0, 1800 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 7;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug4";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Car";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

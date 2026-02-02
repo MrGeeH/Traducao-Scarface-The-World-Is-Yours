@@ -1,0 +1,271 @@
+
+fightBank
+{
+	name "NIS_159_plantation_purchase";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_159_plantation_purchase";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis04";
+				CameraAnimationName "CAM_NIS_159_plantation_purchase_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "sandman";
+				TemplateName "CharTemp_Sandman";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 20;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "sandman";
+				newModel "sandmannisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2206.92;
+					y 25.5996;
+					z -9399.95;
+				};
+				Facing -111.305;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "sandman";
+
+				Position
+				{
+					x -2206.92;
+					y 25.511;
+					z -9399.95;
+				};
+				Facing -111.305;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_159_plantation_purchase_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "sandman";
+				AnimationName "NIS_159_plantation_purchase_sandman";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_159_plantation_purchase_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "sandman";
+				AnimationName "EXP_NIS_159_plantation_purchase_sandman";
+				MixerModelName "sandmannis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1515;
+				FadeInFrames 25;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_159_plantation_purchase";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 30;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_159_plantation_purchase_01^, 0, 4000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 180;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_159_plantation_purchase_02^, 0, 5000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 330;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_159_plantation_purchase_03^, 0, 11000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 570;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_159_plantation_purchase_04^, 0, 3000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 630;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_159_plantation_purchase_05^, 0, 20000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1230;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_159_plantation_purchase_06^, 0, 7000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1440;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_159_plantation_purchase_07^, 0, 3000);";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2206.6;
+					y 25.5996;
+					z -9399.11;
+				};
+				Facing -104.18;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "sandman";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_159_plantation_purchase";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

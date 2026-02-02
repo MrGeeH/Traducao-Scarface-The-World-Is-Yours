@@ -1,0 +1,199 @@
+
+fightBank
+{
+	name "MNIS_S18_1_Sheffields_Death";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S18_1_Sheffields_Death";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S18_1_Sheffields_Death_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Shef";
+				TemplateName "CharTemp_Sheffield";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 12;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -11997.6;
+					y 38.1919;
+					z 30.8681;
+				};
+				Facing -43.3972;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Shef";
+
+				Position
+				{
+					x -11997.3;
+					y 38.1429;
+					z 30.089;
+				};
+				Facing 151.096;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "MainCharacter";
+				IsSecondaryWeapon 0;
+				FrameBegin 60;
+				FrameEnd 63;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S18_1_Sheffields_Death_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Shef";
+				AnimationName "MNIS_S18_1_Sheffields_Death_Shef";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S18_1_Sheffields_Death_01^, 0, 1300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 140;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S18_1_Sheffields_Death_02^, 0, 2000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Shef";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

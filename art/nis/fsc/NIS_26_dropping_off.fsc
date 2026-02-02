@@ -1,0 +1,271 @@
+
+fightBank
+{
+	name "NIS_26_dropping_off";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_26_dropping_off";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "NIS_26_dropping_off";
+				CameraAnimationName "CAM_NIS_26_dropping_off_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "van_one";
+				TemplateName "cubevanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "maribelle";
+				TemplateName "CharTemp_Maribelle";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 19;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "maribelle";
+				newModel "maribellenisDrawable";
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "van_one";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1988.52;
+					y 5.81664;
+					z -964.325;
+				};
+				Facing -158.106;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "maribelle";
+
+				Position
+				{
+					x -1988.61;
+					y 5.85446;
+					z -964.338;
+				};
+				Facing -158.106;
+				Clut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "van_one";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_26_dropping_off_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "maribelle";
+				AnimationName "NIS_26_dropping_off_maribelle";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "van_one";
+				AnimationName "NIS_26_dropping_off_cubevan";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_26_dropping_off_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "maribelle";
+				AnimationName "EXP_NIS_26_dropping_off_maribelle";
+				MixerModelName "maribellenis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 390;
+				FadeInFrames 30;
+				DurationFrames 30;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_26_dropping_off";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 38;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_26_dropping_off_01^, 0, 4300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 155;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_26_dropping_off_02^, 0, 4000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 340;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_26_dropping_off_04^, 0, 2000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "maribelle";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "van_one";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_26_dropping_off";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

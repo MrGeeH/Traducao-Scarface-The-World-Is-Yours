@@ -1,0 +1,228 @@
+
+fightBank
+{
+	name "MNIS_S14_0_Intro_Diaz_Motors";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S14_0_Intro_Diaz_Motors";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S14_0_Intro_Diaz_Motors_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "puma";
+				TemplateName "pumaTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 13;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 126;
+				FadeInFrames 0;
+				DurationFrames 60;
+				FadeOutFrames 10;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 344;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "puma";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "puma";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "puma";
+				AnimationName "MNIS_S14_0_Intro_Diaz_Motors_Car";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1714.96;
+					y 5.62099;
+					z -788.161;
+				};
+				Facing -152.357;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S14_0_Intro_Diaz_Motors_Tony";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateChainsaw";
+				FrameBegin 250;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 60;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S14_0_Intro_Diaz_Motors_01^, 0, 1800 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1714.63;
+					y 6.22287;
+					z -786.849;
+				};
+				Facing -62.3571;
+				Clut -1;
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "puma";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

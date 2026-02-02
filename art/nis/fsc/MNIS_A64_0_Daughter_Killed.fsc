@@ -1,0 +1,345 @@
+
+fightBank
+{
+	name "MNIS_A64_0_Daughter_Killed";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_A64_0_Daughter_Killed";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_A64_0_Daughter_Killed_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug2";
+				TemplateName "CharTemp_Columbia02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Girl";
+				TemplateName "Chartemp_Daughter";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 26;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 180;
+				FadeInFrames 60;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Girl";
+
+				Position
+				{
+					x -1847.11;
+					y 12.0079;
+					z -9130.23;
+				};
+				Facing -28.8944;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x -1848.74;
+					y 12.2896;
+					z -9129.48;
+				};
+				Facing -52.1894;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug2";
+
+				Position
+				{
+					x -1847.83;
+					y 12.1184;
+					z -9131.51;
+				};
+				Facing 179.518;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug1";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug2";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Thug2";
+				IsSecondaryWeapon 0;
+				FrameBegin 6;
+				FrameEnd 8;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Thug2";
+				IsSecondaryWeapon 0;
+				FrameBegin 86;
+				FrameEnd 126;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Thug2";
+				IsSecondaryWeapon 0;
+				FrameBegin 205;
+				FrameEnd 240;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Thug1";
+				IsSecondaryWeapon 0;
+				FrameBegin 34;
+				FrameEnd 44;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Thug1";
+				IsSecondaryWeapon 0;
+				FrameBegin 125;
+				FrameEnd 155;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Girl";
+				EffectType "GoreBloodExplosion";
+				JointName "Head";
+				SourceCharacterName "Thug2";
+				FrameBegin 7;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Girl";
+				EffectType "ShotEffectHeavy";
+				JointName "Pelvis";
+				SourceCharacterName "Thug2";
+				FrameBegin 88;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Girl";
+				EffectType "ShotEffectLight";
+				JointName "Pelvis";
+				SourceCharacterName "Thug2";
+				FrameBegin 102;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Girl";
+				EffectType "Headshot";
+				JointName "Pelvis";
+				SourceCharacterName "Thug2";
+				FrameBegin 115;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Girl";
+				EffectType "GoreBloodExplosion";
+				JointName "Pelvis";
+				SourceCharacterName "Thug2";
+				FrameBegin 228;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Girl";
+				EffectType "ShotEffectHeavy";
+				JointName "Pelvis";
+				SourceCharacterName "Thug1";
+				FrameBegin 36;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Girl";
+				EffectType "Headshot";
+				JointName "Pelvis";
+				SourceCharacterName "Thug1";
+				FrameBegin 134;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Girl";
+				EffectType "Headshot";
+				JointName "Pelvis";
+				SourceCharacterName "Thug1";
+				FrameBegin 144;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_A64_0_Daughter_Killed_Thug1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug2";
+				AnimationName "MNIS_A64_0_Daughter_Killed_Thug2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Girl";
+				AnimationName "MNIS_A64_0_Daughter_Killed_Girl";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Girl";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

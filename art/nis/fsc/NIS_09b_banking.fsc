@@ -1,0 +1,313 @@
+
+fightBank
+{
+	name "NIS_09b_banking";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_09b_banking";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "CAM_NIS_09b_banking";
+				CameraAnimationName "CAM_NIS_09b_banking_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "SBBankTellerNIS";
+				TemplateName "CharTemp_Gen_Bankteller";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 27;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "SBBankTellerNIS";
+				newModel "tellernisDrawable";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "note";
+				CompositeDrawableName "joint1";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1375.47;
+					y 6.18476;
+					z 443.528;
+				};
+				Facing -12.8309;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "SBBankTellerNIS";
+
+				Position
+				{
+					x -1375.56;
+					y 6.2154;
+					z 443.592;
+				};
+				Facing -23.0931;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_09b_banking_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "SBBankTellerNIS";
+				AnimationName "NIS_09b_banking_teller";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_09b_banking_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "note";
+				AnimationName "NIS_09b_banking_note";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "SBBankTellerNIS";
+				AnimationName "EXP_NIS_09b_banking_teller";
+				MixerModelName "tellernis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1110;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_09b_banking";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 15;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_01^, 0, 2300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 90;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_02^, 0, 1700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 140;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_03^, 0, 2700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 225;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_04^, 0, 2100 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 279;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_05^, 0, 2400 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 342;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_06^, 0, 4400 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 480;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_07^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 510;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_08^, 0, 2000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 561;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_09^, 0, 3000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 645;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_10^, 0, 6500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 848;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_11^, 0, 3700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 954;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_09b_banking_12^, 0, 4700 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1376.23;
+					y 6.22627;
+					z 442.876;
+				};
+				Facing -110;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "SBBankTellerNIS";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_09b_banking";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

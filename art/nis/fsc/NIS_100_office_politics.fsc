@@ -1,0 +1,1308 @@
+
+fightBank
+{
+	name "NIS_100_office_politics";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_100_office_politics";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 15;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis100";
+				CameraAnimationName "CAM_NIS_100_office_politics_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Cuban1";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cuban2";
+				TemplateName "CharTemp_Columbia02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cuban3";
+				TemplateName "CharTemp_Columbia03";
+			};
+
+			NISResourceLoader
+			{
+				Name "explode_one";
+				TemplateName "CharTemp_S_Henchman03";
+			};
+
+			NISResourceLoader
+			{
+				Name "explode_two";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "explode_three";
+				TemplateName "CharTemp_Columbia03";
+			};
+
+			NISResourceLoader
+			{
+				Name "explode_four";
+				TemplateName "CharTemp_Columbia02";
+			};
+
+			NISResourceLoader
+			{
+				Name "explode_five";
+				TemplateName "CharTemp_Columbia05";
+			};
+
+			NISResourceLoader
+			{
+				Name "L_stairs_one";
+				TemplateName "CharTemp_Columbia02";
+			};
+
+			NISResourceLoader
+			{
+				Name "L_stairs_two";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "R_stairs_one";
+				TemplateName "CharTemp_S_Henchman03";
+			};
+
+			NISResourceLoader
+			{
+				Name "R_stairs_two";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "R_stairs_three";
+				TemplateName "CharTemp_Columbia05";
+			};
+
+			NISResourceLoader
+			{
+				Name "tony_hench";
+				TemplateName "CharTemp_T_Henchman04";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 123;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisBLKsuitDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2222.04;
+					y 19.05;
+					z -1702.62;
+				};
+				Facing 83.7975;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cuban1";
+
+				Position
+				{
+					x -2238.68;
+					y 15.3339;
+					z -1690.06;
+				};
+				Facing 94.7849;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cuban2";
+
+				Position
+				{
+					x -2238.08;
+					y 15.2449;
+					z -1684.26;
+				};
+				Facing 96.7591;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cuban3";
+
+				Position
+				{
+					x -2238.91;
+					y 15.212;
+					z -1688.48;
+				};
+				Facing 96.7591;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "explode_one";
+
+				Position
+				{
+					x -2221.95;
+					y 12.5022;
+					z -1701.1;
+				};
+				Facing -76.1496;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "explode_two";
+
+				Position
+				{
+					x -2221.72;
+					y 12.5022;
+					z -1701.68;
+				};
+				Facing -62.966;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "explode_three";
+
+				Position
+				{
+					x -2221.99;
+					y 12.3308;
+					z -1702.21;
+				};
+				Facing 92.129;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "explode_four";
+
+				Position
+				{
+					x -2222.03;
+					y 12.5022;
+					z -1703.19;
+				};
+				Facing -112.069;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "explode_five";
+
+				Position
+				{
+					x -2222.05;
+					y 12.5022;
+					z -1703.71;
+				};
+				Facing -87.871;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "tony_hench";
+
+				Position
+				{
+					x -2226.93;
+					y 16.8;
+					z -1695.13;
+				};
+				Facing 125.611;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "L_stairs_one";
+
+				Position
+				{
+					x -2223.61;
+					y 17.7;
+					z -1693.96;
+				};
+				Facing 11.9468;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "L_stairs_two";
+
+				Position
+				{
+					x -2226.66;
+					y 18.1546;
+					z -1695.66;
+				};
+				Facing -27.4446;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "R_stairs_one";
+
+				Position
+				{
+					x -2229.76;
+					y 16.1905;
+					z -1711.59;
+				};
+				Facing 78.185;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "R_stairs_two";
+
+				Position
+				{
+					x -2231.01;
+					y 16.2492;
+					z -1710.88;
+				};
+				Facing 79.2559;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "R_stairs_three";
+
+				Position
+				{
+					x -2231.32;
+					y 16.0764;
+					z -1707.01;
+				};
+				Facing 174.631;
+				Clut -1;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "doors";
+				CompositeDrawableName "closet_doors";
+			};
+
+			NISCameraAnimation
+			{
+				CameraAnimationName "CAM_NIS_100_office_politics_cam";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_100_office_politics_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cuban1";
+				AnimationName "NIS_100_office_politics_h1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cuban2";
+				AnimationName "NIS_100_office_politics_h2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cuban3";
+				AnimationName "NIS_100_office_politics_h3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "explode_one";
+				AnimationName "NIS_100_office_politics_explode_one";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "explode_two";
+				AnimationName "NIS_100_office_politics_explode_two";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "explode_three";
+				AnimationName "NIS_100_office_politics_explode_three";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "explode_four";
+				AnimationName "NIS_100_office_politics_explode_four";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "explode_five";
+				AnimationName "NIS_100_office_politics_explode_five";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "tony_hench";
+				AnimationName "NIS_100_office_politics_tony_hench";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "L_stairs_one";
+				AnimationName "NIS_100_office_politics_L_stairs_one";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "L_stairs_two";
+				AnimationName "NIS_100_office_politics_L_stairs_two";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "R_stairs_one";
+				AnimationName "NIS_100_office_politics_R_stairs_one";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "R_stairs_three";
+				AnimationName "NIS_100_office_politics_R_stairs_three";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "R_stairs_two";
+				AnimationName "NIS_100_office_politics_R_stairs_two";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "doors";
+				AnimationName "NIS_100_office_politics_doors";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_100_office_politics_tony";
+				MixerModelName "tonynisBLKsuit_Face";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateM16Mortar";
+				FrameBegin 98;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Cuban1";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Cuban2";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Cuban3";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Cuban3";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 600;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "explode_one";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 300;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "explode_two";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 300;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "explode_three";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 300;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "explode_four";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 300;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "explode_five";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 300;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "tony_hench";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "L_stairs_one";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 600;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "L_stairs_two";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 600;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "R_stairs_one";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 600;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "R_stairs_two";
+				WeaponTemplateName "WeaponTemplateM16Mortar";
+				FrameBegin 600;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "R_stairs_two";
+				WeaponTemplateName "WeaponTemplateM16Mortar";
+				FrameBegin 600;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "MainCharacter";
+				IsSecondaryWeapon 1;
+				FrameBegin 615;
+				FrameEnd 645;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "MainCharacter";
+				IsSecondaryWeapon 0;
+				FrameBegin 796;
+				FrameEnd 822;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "MainCharacter";
+				IsSecondaryWeapon 0;
+				FrameBegin 856;
+				FrameEnd 952;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "MainCharacter";
+				IsSecondaryWeapon 0;
+				FrameBegin 1026;
+				FrameEnd 1120;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "MainCharacter";
+				IsSecondaryWeapon 0;
+				FrameBegin 1168;
+				FrameEnd 1354;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Cuban1";
+				IsSecondaryWeapon 1;
+				FrameBegin 188;
+				FrameEnd 300;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Cuban1";
+				IsSecondaryWeapon 1;
+				FrameBegin 1187;
+				FrameEnd 1211;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Cuban2";
+				IsSecondaryWeapon 1;
+				FrameBegin 186;
+				FrameEnd 305;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Cuban2";
+				IsSecondaryWeapon 1;
+				FrameBegin 1171;
+				FrameEnd 1272;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Cuban3";
+				IsSecondaryWeapon 1;
+				FrameBegin 182;
+				FrameEnd 237;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "L_stairs_one";
+				IsSecondaryWeapon 1;
+				FrameBegin 978;
+				FrameEnd 1064;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "L_stairs_two";
+				IsSecondaryWeapon 1;
+				FrameBegin 1092;
+				FrameEnd 1128;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "R_stairs_one";
+				IsSecondaryWeapon 1;
+				FrameBegin 867;
+				FrameEnd 923;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "R_stairs_two";
+				IsSecondaryWeapon 1;
+				FrameBegin 910;
+				FrameEnd 948;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "tony_hench";
+				IsSecondaryWeapon 1;
+				FrameBegin 209;
+				FrameEnd 250;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "tony_hench";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "L_stairs_one";
+				FrameBegin 302;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "tony_hench";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_1";
+				SourceCharacterName "L_stairs_one";
+				FrameBegin 315;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "tony_hench";
+				EffectType "ShotEffectHeavy";
+				JointName "Clavicle_L";
+				SourceCharacterName "L_stairs_one";
+				FrameBegin 329;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "tony_hench";
+				EffectType "ShotEffectHeavy";
+				JointName "Pelvis";
+				SourceCharacterName "L_stairs_one";
+				FrameBegin 542;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "tony_hench";
+				EffectType "GoreBloodExplosion";
+				JointName "Spine_2";
+				SourceCharacterName "L_stairs_one";
+				FrameBegin 348;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "explode_one";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_1";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 640;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "explode_two";
+				EffectType "GoreBloodExplosion";
+				JointName "Spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 640;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "explode_three";
+				EffectType "GrenadeExplosion";
+				JointName "Spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 639;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "explode_four";
+				EffectType "GoreBloodExplosion";
+				JointName "Spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 640;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "explode_five";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 640;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "R_stairs_one";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 862;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "R_stairs_one";
+				EffectType "ShotEffectHeavy";
+				JointName "Clavicle_L";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 868;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "R_stairs_one";
+				EffectType "ShotEffectHeavy";
+				JointName "Clavicle_R";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 872;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "R_stairs_two";
+				EffectType "ShotEffectLight";
+				JointName "Clavicle_L";
+				SourceCharacterName "R_stairs_one";
+				FrameBegin 906;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "R_stairs_two";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "R_stairs_one";
+				FrameBegin 916;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "MainCharacter";
+				EffectType "ShotEffectHeavy";
+				JointName "Clavicle_L";
+				SourceCharacterName "L_stairs_one";
+				FrameBegin 1017;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "MainCharacter";
+				EffectType "ShotEffectLight";
+				JointName "Spine_2";
+				SourceCharacterName "L_stairs_one";
+				FrameBegin 1021;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "MainCharacter";
+				EffectType "ShotEffectLight";
+				JointName "Clavicle_R";
+				SourceCharacterName "L_stairs_one";
+				FrameBegin 1024;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "L_stairs_one";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1043;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "L_stairs_one";
+				EffectType "ShotEffectLight";
+				JointName "Clavicle_R";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1048;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "L_stairs_one";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_1";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1052;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "L_stairs_one";
+				EffectType "ShotEffectLight";
+				JointName "Clavicle_L";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1058;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "L_stairs_two";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1099;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "L_stairs_two";
+				EffectType "ShotEffectHeavy";
+				JointName "Clavicle_L";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1104;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "L_stairs_two";
+				EffectType "ShotEffectLight";
+				JointName "Clavicle_R";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1108;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "L_stairs_two";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_1";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1112;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "L_stairs_two";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1115;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Cuban3";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1326;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Cuban3";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1330;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Cuban3";
+				EffectType "ShotEffectHeavy";
+				JointName "Clavicle_R";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1338;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Cuban3";
+				EffectType "ShotEffectHeavy";
+				JointName "Clavicle_L";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 1344;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "OfficeDoors";
+				StateName "idle";
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "OfficeDoors";
+				StateName "damage1";
+				FrameBegin 625;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "OfficeDoors";
+				StateName "final";
+				FrameBegin 642;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Railing";
+				StateName "idle";
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Railing";
+				StateName "damage1";
+				FrameBegin 630;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Railing";
+				StateName "final";
+				FrameBegin 635;
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1560;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_100_office_politics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 315;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_01^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 345;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_02^, 0, 2500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 450;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_03^, 0, 1700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 530;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_04^, 0, 2000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 680;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_05^, 0, 2000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 780;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_06^, 0, 1500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 880;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_07^, 0, 1500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1020;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_08^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1080;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_09^, 0, 1200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1200;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_10^, 0, 1200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1260;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_11^, 0, 1200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1305;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_12^, 0, 1200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1365;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_13^, 0, 1700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1425;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_14^, 0, 3000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1530;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_100_Office_Politics_15^, 0, 2000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 22;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_100_office_politics";
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "";
+				FrameBegin 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2227.61;
+					y 19.0188;
+					z -1701.13;
+				};
+				Facing 95.9064;
+				Clut -1;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "OfficeDoors";
+				StateName "final";
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Railing";
+				StateName "final";
+				FrameBegin 0;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "MainCharacter";
+				JointName "";
+				Damage 1;
+				FrameBegin 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cuban1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cuban2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cuban3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "explode_one";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "explode_two";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "explode_three";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "explode_four";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "explode_five";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "tony_hench";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "L_stairs_one";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "L_stairs_two";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "R_stairs_one";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "R_stairs_two";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "R_stairs_three";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

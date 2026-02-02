@@ -1,0 +1,240 @@
+
+fightBank
+{
+	name "MNIS_S10_1_All_Hands_on_Deck";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S10_1_All_Hands_on_Deck";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S10_1_All_Hands_on_Deck_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC1";
+				TemplateName "CharTemp_N_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC2";
+				TemplateName "CharTemp_N_Henchman02";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC3";
+				TemplateName "CharTemp_N_Henchman03";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 14;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 95;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC1";
+
+				Position
+				{
+					x -2803.67;
+					y 4.906;
+					z -8228.6;
+				};
+				Facing -69.0877;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC2";
+
+				Position
+				{
+					x -2803.08;
+					y 4.90604;
+					z -8226.91;
+				};
+				Facing -70.2617;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC3";
+
+				Position
+				{
+					x -2803.03;
+					y 4.90604;
+					z -8226.31;
+				};
+				Facing -64.4988;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "NPC1";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "NPC2";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "NPC3";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC1";
+				AnimationName "MNIS_S10_1_All_Hands_on_Deck_NPC1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC2";
+				AnimationName "MNIS_S10_1_All_Hands_on_Deck_NPC2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC3";
+				AnimationName "MNIS_S10_1_All_Hands_on_Deck_NPC3";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC3";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

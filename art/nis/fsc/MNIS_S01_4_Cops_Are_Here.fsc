@@ -1,0 +1,606 @@
+
+fightBank
+{
+	name "MNIS_S01_4_Cops_Are_Here";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S01_4_Cops_Are_Here";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 13;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S01_4_Cops_Are_Here_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "DEA1";
+				TemplateName "CharTemp_Dea_Uniform01";
+			};
+
+			NISResourceLoader
+			{
+				Name "DEA2";
+				TemplateName "CharTemp_Dea_Uniform02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Swat1";
+				TemplateName "CharTemp_Swat02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Swat2";
+				TemplateName "CharTemp_Swat01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Swat3";
+				TemplateName "CharTemp_Swat02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Swat4";
+				TemplateName "CharTemp_Swat02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Swat5";
+				TemplateName "CharTemp_Swat02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Swat6";
+				TemplateName "CharTemp_Swat02";
+			};
+
+			NISResourceLoader
+			{
+				Name "DEAvan";
+				TemplateName "DEA_vanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "SWATvan";
+				TemplateName "swat_vanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Car1";
+				TemplateName "PoliceCarTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Car2";
+				TemplateName "PoliceCarTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 45;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 208;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car1";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car2";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "DEAvan";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "SWATvan";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car1";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car2";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "DEAvan";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "SWATvan";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car1";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_Car1";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car2";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_Car2";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "DEAvan";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_DEAvan";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "SWATvan";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_SWATvan";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "DEA1";
+
+				Position
+				{
+					x -2237.56;
+					y 12.6431;
+					z -1653.05;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "DEA2";
+
+				Position
+				{
+					x -2234.44;
+					y 12.6629;
+					z -1651.6;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "SWAT1";
+
+				Position
+				{
+					x -2247.44;
+					y 14.7076;
+					z -1642.6;
+				};
+				Facing -174.082;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "SWAT2";
+
+				Position
+				{
+					x -2250.22;
+					y 7.81719;
+					z -1653.13;
+				};
+				Facing -20.8353;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "SWAT3";
+
+				Position
+				{
+					x -2254.4;
+					y 7.81719;
+					z -1650;
+				};
+				Facing -51.8297;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "SWAT4";
+
+				Position
+				{
+					x -2250.22;
+					y 7.81719;
+					z -1653.13;
+				};
+				Facing -20.8353;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "SWAT5";
+
+				Position
+				{
+					x -2247.44;
+					y 14.7076;
+					z -1642.6;
+				};
+				Facing -174.082;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "SWAT6";
+
+				Position
+				{
+					x -2238.32;
+					y 12.6998;
+					z -1643.54;
+				};
+				Facing -174.082;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "DEA1";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "DEA2";
+				WeaponTemplateName "WeaponTemplateM16";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "SWAT1";
+				WeaponTemplateName "WeaponTemplateM16";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "SWAT2";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "SWAT3";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "SWAT4";
+				WeaponTemplateName "WeaponTemplateM16";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "SWAT5";
+				WeaponTemplateName "WeaponTemplateM16";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "SWAT6";
+				WeaponTemplateName "WeaponTemplateM16";
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "DEA1";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_DEA1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "DEA2";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_DEA2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "SWAT1";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_SWAT1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "SWAT2";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_SWAT2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "SWAT3";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_SWAT3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "SWAT4";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_SWAT4";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "SWAT5";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_SWAT5";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "SWAT6";
+				AnimationName "MNIS_S01_4_Cops_Are_Here_SWAT6";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_MNIS_S01_4_Cops_Are_Here";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 17;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S01_4_Cops_Are_Here_01^, 0, 1000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 50;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S01_4_Cops_Are_Here_02^, 0, 1000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 107;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S01_4_Cops_Are_Here_03^, 0, 1500);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 191;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S01_4_Cops_Are_Here_04^, 0, 1500);";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 13;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "DEA1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "DEA2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "SWAT1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "SWAT2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "SWAT3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "SWAT4";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "SWAT5";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "SWAT6";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Car1";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Car2";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "DEAvan";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "SWATvan";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_MNIS_S01_4_Cops_Are_Here";
+			};
+		};
+	};
+};

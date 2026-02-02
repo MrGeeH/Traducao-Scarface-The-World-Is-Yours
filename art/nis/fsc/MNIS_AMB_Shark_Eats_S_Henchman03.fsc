@@ -1,0 +1,196 @@
+
+fightBank
+{
+	name "MNIS_AMB_Shark_Eats_S_Henchman03";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_AMB_Shark_Eats_S_Henchman03";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_AMB_Shark_Eats_Busi_Man02_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0.2;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Shark";
+				TemplateName "CharTemp_Shark";
+			};
+
+			NISResourceLoader
+			{
+				Name "Body";
+				TemplateName "CharTemp_S_Henchman03";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 10;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 165;
+				FadeInFrames 15;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Body";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Shark";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "Body";
+				JointName "";
+				Damage 1;
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Body";
+				AnimationName "MNIS_AMB_Shark_Eats_Busi_Man02_Body";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Shark";
+				AnimationName "MNIS_AMB_Shark_Eats_Busi_Man02_Shark";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Shark";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Body";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

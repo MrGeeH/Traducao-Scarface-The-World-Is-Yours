@@ -1,0 +1,161 @@
+
+fightBank
+{
+	name "MNIS_AMB_Sniper_Takes_Out_Tony";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_AMB_Sniper_Takes_Out_Tony";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_AMB_Sniper_Takes_Out_Tony_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop";
+				TemplateName "CharTemp_Swat01";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 8;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop";
+				AnimationName "MNIS_AMB_Sniper_Takes_Out_Tony_Cop";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Cop";
+				WeaponTemplateName "WeaponTemplateSniper";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Cop";
+				IsSecondaryWeapon 0;
+				FrameBegin 75;
+				FrameEnd 77;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

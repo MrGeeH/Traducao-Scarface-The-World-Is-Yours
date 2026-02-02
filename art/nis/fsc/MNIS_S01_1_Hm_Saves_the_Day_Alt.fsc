@@ -1,0 +1,531 @@
+
+fightBank
+{
+	name "MNIS_S01_1_Hm_Saves_the_Day_Alt";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S01_1_Hm_Saves_the_Day_Alt";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S01_1_Hm_Saves_the_Day_Alt_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Hm";
+				TemplateName "CharTemp_T_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug";
+				TemplateName "CharTemp_Columbia02";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC1";
+				TemplateName "CharTemp_Columbia04";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC2";
+				TemplateName "CharTemp_Columbia05";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 45;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 769;
+				FadeInFrames 15;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "Hm";
+				newModel "MNIS_T_Henchman_01Drawable";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Hm";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "NPC1";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "NPC2";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Hm";
+				IsSecondaryWeapon 0;
+				FrameBegin 119;
+				FrameEnd 126;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "NPC2";
+				EffectType "GoreBloodExplosion";
+				JointName "Spine_2";
+				SourceCharacterName "Hm";
+				FrameBegin 127;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "NPC2";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_1";
+				SourceCharacterName "Hm";
+				FrameBegin 135;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "NPC2";
+				EffectType "ShotEffectLight";
+				JointName "Spine_2";
+				SourceCharacterName "Hm";
+				FrameBegin 142;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "NPC2";
+				EffectType "GoreBloodExplosion";
+				JointName "Spine_2";
+				SourceCharacterName "Hm";
+				FrameBegin 150;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "NPC2";
+				EffectType "Headshot";
+				JointName "Head";
+				SourceCharacterName "Hm";
+				FrameBegin 158;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "NPC2";
+				JointName "Spine_2";
+				Damage 0.5;
+				FrameBegin 127;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "NPC2";
+				JointName "";
+				Damage 0.75;
+				FrameBegin 135;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "NPC1";
+				EffectType "Headshot";
+				JointName "Head";
+				SourceCharacterName "Hm";
+				FrameBegin 168;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "NPC1";
+				JointName "Head";
+				Damage 1;
+				FrameBegin 168;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "NPC1";
+				JointName "Spine_2";
+				Damage 0.5;
+				FrameBegin 168;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Thug";
+				IsSecondaryWeapon 0;
+				FrameBegin 691;
+				FrameEnd 740;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Hm";
+				EffectType "GoreBloodExplosion";
+				JointName "Spine_2";
+				SourceCharacterName "Thug";
+				FrameBegin 715;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Hm";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "Thug";
+				FrameBegin 720;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Hm";
+				EffectType "GoreBloodExplosion";
+				JointName "Spine_1";
+				SourceCharacterName "Thug";
+				FrameBegin 725;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Hm";
+				EffectType "GoreBloodExplosion";
+				JointName "Spine_2";
+				SourceCharacterName "Thug";
+				FrameBegin 730;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Hm";
+				EffectType "Headshot";
+				JointName "Spine_1";
+				SourceCharacterName "Thug";
+				FrameBegin 735;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Hm";
+				EffectType "Headshot";
+				JointName "Neck";
+				SourceCharacterName "Thug";
+				FrameBegin 740;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "Hm";
+				JointName "";
+				Damage 0.25;
+				FrameBegin 715;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "Hm";
+				JointName "";
+				Damage 0.5;
+				FrameBegin 720;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "Hm";
+				JointName "";
+				Damage 0.75;
+				FrameBegin 725;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "Hm";
+				JointName "";
+				Damage 1;
+				FrameBegin 730;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2224.85;
+					y 14.8721;
+					z -1725.86;
+				};
+				Facing -5.50045;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug";
+
+				Position
+				{
+					x -2243.54;
+					y 15.4734;
+					z -1729.7;
+				};
+				Facing 177.932;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Hm";
+
+				Position
+				{
+					x -2224.55;
+					y 14.8513;
+					z -1728.87;
+				};
+				Facing 179.235;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC1";
+
+				Position
+				{
+					x -2230;
+					y 14.8117;
+					z -1716.53;
+				};
+				Facing -56.8217;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC2";
+
+				Position
+				{
+					x -2234.18;
+					y 15.4511;
+					z -1718.8;
+				};
+				Facing -64.3256;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S01_1_Hm_Saves_the_Day_Alt_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Hm";
+				AnimationName "MNIS_S01_1_Hm_Saves_the_Day_Alt_Hm";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug";
+				AnimationName "MNIS_S01_1_Hm_Saves_the_Day_Alt_Thug";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC1";
+				AnimationName "MNIS_S01_1_Hm_Saves_the_Day_Alt_NPC1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC2";
+				AnimationName "MNIS_S01_1_Hm_Saves_the_Day_Alt_NPC2";
+			};
+
+			NISStatePropState
+			{
+				StatePropName "SecretDoor";
+				StateName "opening";
+				FrameBegin 651;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 219;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S01_1_Hm_Saves_the_Day_01^, 0, 9300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 495;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S01_1_Hm_Saves_the_Day_02^, 0, 1800 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 7;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Hm";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC2";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2243.62;
+					y 15.5085;
+					z -1736.16;
+				};
+				Facing 70.2739;
+				Clut -1;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

@@ -1,0 +1,406 @@
+
+fightBank
+{
+	name "NIS_140_chop_shop_suey";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_140_chop_shop_suey";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 6;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "NIS_140_chop_shop_suey";
+				CameraAnimationName "CAM_NIS_140_chop_shop_suey_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "maribelle";
+				TemplateName "CharTemp_Maribelle";
+			};
+
+			NISResourceLoader
+			{
+				Name "boxA";
+				TemplateName "CharTemp_His_Male01";
+			};
+
+			NISResourceLoader
+			{
+				Name "boxB";
+				TemplateName "CharTemp_His_Male02";
+			};
+
+			NISResourceLoader
+			{
+				Name "boxE";
+				TemplateName "CharTemp_Refugee02";
+			};
+
+			NISResourceLoader
+			{
+				Name "boxF";
+				TemplateName "CharTemp_Pirate01";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 30;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -260.23;
+					y 3.2646;
+					z 341.307;
+				};
+				Facing -130.212;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "maribelle";
+
+				Position
+				{
+					x -267.919;
+					y 3.272;
+					z 335.663;
+				};
+				Facing 150.393;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "boxA";
+
+				Position
+				{
+					x -274.014;
+					y 3.38184;
+					z 341.471;
+				};
+				Facing -68.9866;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "boxB";
+
+				Position
+				{
+					x -271.548;
+					y 3.37486;
+					z 339.766;
+				};
+				Facing -83.6897;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "boxE";
+
+				Position
+				{
+					x -279.034;
+					y 3.34416;
+					z 343.132;
+				};
+				Facing -76.8188;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "boxF";
+
+				Position
+				{
+					x -272.458;
+					y 3.39087;
+					z 340.082;
+				};
+				Facing -75.9394;
+				Clut -1;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "boxA";
+				CompositeDrawableName "boxA";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "boxB";
+				CompositeDrawableName "boxB";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "boxC";
+				CompositeDrawableName "boxC";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "boxD";
+				CompositeDrawableName "boxD";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "boxes";
+				CompositeDrawableName "boxes";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_140_chop_shop_suey_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "maribelle";
+				AnimationName "NIS_140_chop_shop_suey_maribelle";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "boxA";
+				AnimationName "NIS_140_chop_shop_suey_boxA";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "boxB";
+				AnimationName "NIS_140_chop_shop_suey_boxB";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "boxE";
+				AnimationName "NIS_140_chop_shop_suey_boxE";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "boxF";
+				AnimationName "NIS_140_chop_shop_suey_boxF";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_140_chop_shop_suey_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "boxA";
+				AnimationName "NIS_140_chop_shop_suey_crateA";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "boxB";
+				AnimationName "NIS_140_chop_shop_suey_crateB";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "boxC";
+				AnimationName "NIS_140_chop_shop_suey_crateC";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "boxD";
+				AnimationName "NIS_140_chop_shop_suey_crateD";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "boxes";
+				AnimationName "NIS_140_chop_shop_suey_boxes";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 480;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_140_chop_shop_suey";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 390;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^vocal\\\\tony\\\\nis300_01^, 0, 2000);";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 9;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -261.399;
+					y 3.2646;
+					z 340.689;
+				};
+				Facing 55;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "maribelle";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "boxA";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "boxB";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "boxE";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "boxF";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_140_chop_shop_suey";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

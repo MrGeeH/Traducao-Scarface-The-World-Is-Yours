@@ -1,0 +1,342 @@
+
+fightBank
+{
+	name "MNIS_S14_0_Diaz_Surprise";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S14_0_Diaz_Surprise";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S14_0_Diaz_Surprise_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_D_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug2";
+				TemplateName "CharTemp_D_Henchman02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug3";
+				TemplateName "CharTemp_D_Henchman03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Diaz";
+				TemplateName "CharTemp_Edgar_Diaz";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 23;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 540;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1703.23;
+					y 9.71;
+					z -780.248;
+				};
+				Facing -119.187;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x -1704.24;
+					y 9.74786;
+					z -771.758;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug2";
+
+				Position
+				{
+					x -1706.31;
+					y 9.75271;
+					z -771.786;
+				};
+				Facing -75.8065;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug3";
+
+				Position
+				{
+					x -1711.94;
+					y 9.7795;
+					z -768.95;
+				};
+				Facing -179.477;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Diaz";
+
+				Position
+				{
+					x -1706.63;
+					y 9.73976;
+					z -772.767;
+				};
+				Facing -11.7231;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateChainsaw";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug1";
+				WeaponTemplateName "WeaponTemplateMachete";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug2";
+				WeaponTemplateName "WeaponTemplateMetalPipe";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug3";
+				WeaponTemplateName "WeaponTemplateMachete";
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S14_0_Diaz_Surprise_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_S14_0_Diaz_Surprise_Thug1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug2";
+				AnimationName "MNIS_S14_0_Diaz_Surprise_Thug2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug3";
+				AnimationName "MNIS_S14_0_Diaz_Surprise_Thug3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Diaz";
+				AnimationName "MNIS_S14_0_Diaz_Surprise_Diaz";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 95;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S14_0_Diaz_Surprise_01^, 0, 2800 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 249;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S14_0_Diaz_Surprise_02^, 0, 1200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 305;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S14_0_Diaz_Surprise_03^, 0, 2000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 445;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S14_0_Diaz_Surprise_04^, 0, 3100 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 7;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1702.1;
+					y 9.78543;
+					z -773.174;
+				};
+				Facing 105.488;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Diaz";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug3";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

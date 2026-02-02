@@ -1,0 +1,463 @@
+
+fightBank
+{
+	name "NIS_04_coco";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_04_coco";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 6;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis04";
+				CameraAnimationName "CAM_NIS_04_coco_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Coco";
+				TemplateName "CharTemp_Coco";
+			};
+
+			NISResourceLoader
+			{
+				Name "girl1";
+				TemplateName "CharTemp_B_Bimbo02";
+			};
+
+			NISResourceLoader
+			{
+				Name "girl2";
+				TemplateName "CharTemp_B_Bimbo03";
+			};
+
+			NISResourceLoader
+			{
+				Name "girl3";
+				TemplateName "CharTemp_B_Bimbo04";
+			};
+
+			NISResourceLoader
+			{
+				Name "guy";
+				TemplateName "CharTemp_Young_male01";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 37;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "Coco";
+				newModel "coconisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1357.91;
+					y 2.338;
+					z 218.883;
+				};
+				Facing 73.5956;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Coco";
+
+				Position
+				{
+					x -1357.46;
+					y 2.41814;
+					z 215.146;
+				};
+				Facing 157.652;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "girl1";
+
+				Position
+				{
+					x -1361.12;
+					y 2.415;
+					z 207.981;
+				};
+				Facing 63.7868;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "girl2";
+
+				Position
+				{
+					x -1361.16;
+					y 2.415;
+					z 207.715;
+				};
+				Facing -117.034;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "girl3";
+
+				Position
+				{
+					x -1363.87;
+					y 2.415;
+					z 206.512;
+				};
+				Facing -115.76;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "guy";
+
+				Position
+				{
+					x -1363.88;
+					y 2.415;
+					z 206.717;
+				};
+				Facing 52.0141;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_04_coco_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Coco";
+				AnimationName "NIS_04_coco_coco";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "girl1";
+				AnimationName "NIS_04_coco_sitgirl";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "girl2";
+				AnimationName "NIS_04_coco_sitgirl2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "guy";
+				AnimationName "NIS_04_coco_guy";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "girl3";
+				AnimationName "NIS_04_coco_sitgirl3";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_04_coco_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Coco";
+				AnimationName "EXP_NIS_04_coco_coco";
+				MixerModelName "coconis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 2022;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_04_coco";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_01^, 0, 1800 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 30;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_02^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 60;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_03^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 90;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_04^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 120;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_05^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 165;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_06^, 0, 6500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 367;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_07^, 0, 4000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 487;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_08^, 0, 6500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 705;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_09^, 0, 4000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 853;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_10^, 0, 10000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1165;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_11^, 0, 7100 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1390;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_12^, 0, 3900 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1513;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_13^, 0, 3000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1609;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_14^, 0, 8600 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1870;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_15^, 0, 2100 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1951;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_04_Coco_16^, 0, 2300 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 10;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1358.17;
+					y 2.46381;
+					z 216.045;
+				};
+				Facing -20;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Coco";
+
+				Position
+				{
+					x -1356.76;
+					y 2.41814;
+					z 214.369;
+				};
+				Facing 157.652;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Coco";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Girl1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Girl3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Girl2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "guy";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_04_coco";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

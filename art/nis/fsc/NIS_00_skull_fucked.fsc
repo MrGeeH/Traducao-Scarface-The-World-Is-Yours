@@ -1,0 +1,58 @@
+
+fightBank
+{
+	name "NIS_00_skull_fucked";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_00_skull_fucked";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 0;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 0;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 0;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+		};
+	};
+};

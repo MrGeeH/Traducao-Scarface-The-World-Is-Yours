@@ -1,0 +1,450 @@
+
+fightBank
+{
+	name "NIS_171_Tub_Talk";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_171_Tub_Talk";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "NIS_171_Tub_Talk";
+				CameraAnimationName "CAM_NIS_171_Tub_Talk_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "tony";
+				TemplateName "CharTemp_S_B_Guard01";
+			};
+
+			NISResourceLoader
+			{
+				Name "venus";
+				TemplateName "CharTemp_S_B_Guard01";
+			};
+
+			NISResourceLoader
+			{
+				Name "SosaBG";
+				TemplateName "CharTemp_S_B_Guard01";
+			};
+
+			NISResourceLoader
+			{
+				Name "scarfacetitle";
+				TemplateName "";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 37;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1480;
+				ScriptFunctionCall "^scarfacetitle.pag^.SetVisible( true );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1838;
+				ScriptFunctionCall "^scarfacetitle.pag^.SetVisible( false );";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "black2";
+				CompositeDrawableName "black2";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "black2";
+				AnimationName "NIS_171_Tub_Talk_black2";
+			};
+
+			NISSwapModel
+			{
+				Character "tony";
+				newModel "tonynisNakedDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "venus";
+				newModel "venusnisNakedDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "SosaBG";
+				newModel "sosaBGnisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "tony";
+
+				Position
+				{
+					x -2220.99;
+					y 17.9946;
+					z -1740.71;
+				};
+				Facing 179.124;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "venus";
+
+				Position
+				{
+					x -2220.99;
+					y 17.9845;
+					z -1740.71;
+				};
+				Facing 179.124;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "SosaBG";
+
+				Position
+				{
+					x -2221.81;
+					y 19.0633;
+					z -1741.54;
+				};
+				Facing -75.0538;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2221.93;
+					y 20.8229;
+					z -1745.97;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "tray";
+				CompositeDrawableName "tray";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "glass";
+				CompositeDrawableName "glasscup";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "cigar";
+				CompositeDrawableName "cigar";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "cup";
+				CompositeDrawableName "venuscup";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "tony";
+				AnimationName "NIS_171_Tub_Talk_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "venus";
+				AnimationName "NIS_171_Tub_Talk_venus";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "SosaBG";
+				AnimationName "NIS_171_Tub_Talk_sosaBG";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "tony";
+				AnimationName "EXP_NIS_171_Tub_Talk_tony";
+				MixerModelName "tonynisNaked_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "venus";
+				AnimationName "EXP_NIS_171_Tub_Talk_venus";
+				MixerModelName "venusnisNaked_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "SosaBG";
+				AnimationName "EXP_NIS_171_Tub_Talk_sosaBG";
+				MixerModelName "sosaBGnis_Face";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "tray";
+				AnimationName "NIS_171_Tub_Talk_tray";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "glass";
+				AnimationName "NIS_171_Tub_Talk_glass";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "cigar";
+				AnimationName "NIS_171_Tub_Talk_cigar";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "cup";
+				AnimationName "NIS_171_Tub_Talk_whiskey";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1360;
+				FadeInFrames 60;
+				DurationFrames 30;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1810;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_171_Tub_Talk";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 129;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_171_tub_talk_01^, 0, 10000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 471;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_171_tub_talk_02^, 0, 1300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 582;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_171_tub_talk_03^, 0, 3300);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 744;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_171_tub_talk_04^, 0, 3000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 849;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_171_tub_talk_05^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 900;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_171_tub_talk_06^, 0, 14400);";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 9;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "MainCharacter";
+				JointName "";
+				Damage 0;
+				FrameBegin 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2219.94;
+					y 19.08;
+					z -1736.07;
+				};
+				Facing -122;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "tony";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "SosaBG";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "venus";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_171_Tub_Talk";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "DestroyScroobyProject( 'scarfacetitle.prj' );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+
+			NISHoldCameraPosition
+			{
+
+				Position
+				{
+					x -2220.97;
+					y 20.2018;
+					z -1741.08;
+				};
+
+				Direction
+				{
+					x 0.135304;
+					y 0.0777918;
+					z 0.987746;
+				};
+				WorldSpace 0;
+			};
+		};
+	};
+};

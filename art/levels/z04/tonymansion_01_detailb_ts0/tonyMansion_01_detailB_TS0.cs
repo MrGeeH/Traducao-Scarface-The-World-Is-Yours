@@ -1,0 +1,11 @@
+Renderer_PropCreateBegin("tonyMansion_01_detailB_TS0.p3d", "9");
+    Renderer_PropAddLOD("bb_recroom","0","10000","5","0","-2226.44","1720.48");
+    Renderer_PropAddLOD("reading_room","0","10000","5","0","-2254.42","1725.66");
+    Renderer_PropAddLOD("additive_decals","0","10000","5","0","-2231.91","1721.15");
+    Renderer_PropAddLOD("Billiard_details","0","10000","5","0","-2229.8","1719.88");
+    Renderer_PropAddLOD("pool_room","0","500","10","0","-2225.34","1726.17");
+    Renderer_PropAddLOD("tunnel_down_grp","0","10000","5","0","-2260.94","1724.5");
+    Renderer_PropAddLOD("hallway","0","10000","5","0","-2233.29","1727.67");
+    Renderer_PropAddLOD("shadowed_stuff","0","10000","5","0","-2229.8","1721.89");
+    Renderer_PropAddLOD("interiorfloors_mansion","0","10000","5","0","0","0");
+Renderer_PropCreateEnd();

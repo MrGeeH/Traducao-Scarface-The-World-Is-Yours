@@ -1,0 +1,354 @@
+
+fightBank
+{
+	name "MNIS_A56_1_Goon_Beaches_Boat";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_A56_1_Goon_Beaches_Boat";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 7;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_A56_1_Goon_Beaches_Boat_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Boat";
+				TemplateName "SportFishingBoatTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Truck";
+				TemplateName "TruckTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug2";
+				TemplateName "CharTemp_Columbia02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug3";
+				TemplateName "CharTemp_Columbia03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug4";
+				TemplateName "CharTemp_Columbia04";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 23;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 395;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x -4521.43;
+					y -0.375682;
+					z -8919.25;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug2";
+
+				Position
+				{
+					x -4475.77;
+					y 1.75198;
+					z -8884.5;
+				};
+				Facing 106.263;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug3";
+
+				Position
+				{
+					x -4475.06;
+					y 1.75447;
+					z -8884.52;
+				};
+				Facing -73.0569;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug4";
+
+				Position
+				{
+					x -4475.35;
+					y 1.7582;
+					z -8885.07;
+				};
+				Facing 12.2089;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug2";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug3";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug4";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Boat";
+				VehicleType "Boat";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Truck";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Boat";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Truck";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Boat";
+				AnimationName "PTRN_MNIS_A56_1_Goon_Beaches_Boat_Boat";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Truck";
+				AnimationName "PTRN_MNIS_A56_1_Goon_Beaches_Boat_Truck";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_A56_1_Goon_Beaches_Boat_Thug1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug2";
+				AnimationName "MNIS_A56_1_Goon_Beaches_Boat_Thug2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug3";
+				AnimationName "MNIS_A56_1_Goon_Beaches_Boat_Thug3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug4";
+				AnimationName "MNIS_A56_1_Goon_Beaches_Boat_Thug4";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 240;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_A56_1_Goon_Beaches_Boat_01^, 0, 1500 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 7;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug4";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Boat";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

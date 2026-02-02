@@ -1,0 +1,843 @@
+
+fightBank
+{
+	name "NIS_00_credits";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_00_credits";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 13;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "NIS_00_credits";
+				CameraAnimationName "CAM_NIS_00_credits_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "hoe1";
+				TemplateName "CharTemp_Hoe02";
+			};
+
+			NISResourceLoader
+			{
+				Name "hoe2";
+				TemplateName "CharTemp_Hoe03";
+			};
+
+			NISResourceLoader
+			{
+				Name "granma";
+				TemplateName "CharTemp_Old_Female";
+			};
+
+			NISResourceLoader
+			{
+				Name "granpa";
+				TemplateName "CharTemp_Old_His_Male";
+			};
+
+			NISResourceLoader
+			{
+				Name "pimp";
+				TemplateName "CharTemp_His_Male01";
+			};
+
+			NISResourceLoader
+			{
+				Name "tonycar";
+				TemplateName "QMCreampuffTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "garbage";
+				TemplateName "garbage_truckTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "jupiter";
+				TemplateName "JupiterTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "hippy";
+				TemplateName "HippyVanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "sedan";
+				TemplateName "SedanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "wagon";
+				TemplateName "StationWagonTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "scarfacetitle";
+				TemplateName "";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 81;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -261.368;
+					y 4.04701;
+					z -667.828;
+				};
+				Facing -44.8075;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "hoe1";
+
+				Position
+				{
+					x -1573.48;
+					y 5.61745;
+					z -1082.82;
+				};
+				Facing -118.756;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "hoe2";
+
+				Position
+				{
+					x -1574.84;
+					y 5.73295;
+					z -1082.19;
+				};
+				Facing 148.306;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "granma";
+
+				Position
+				{
+					x -1557.44;
+					y 5.54437;
+					z -1067.28;
+				};
+				Facing 136.752;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "granpa";
+
+				Position
+				{
+					x -1791.1;
+					y 5.56048;
+					z -1124.17;
+				};
+				Facing -102.79;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "pimp";
+
+				Position
+				{
+					x -1790.05;
+					y 5.58909;
+					z -1124.19;
+				};
+				Facing 96.7685;
+				Clut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "tonycar";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "garbage";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "jupiter";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "sedan";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "hippy";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "wagon";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "tonycar";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "garbage";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "jupiter";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "sedan";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "hippy";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "wagon";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "cars";
+				CompositeDrawableName "carparked";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "cars2";
+				CompositeDrawableName "carparked2";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "cars3";
+				CompositeDrawableName "carparked3";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "cars4";
+				CompositeDrawableName "carparked4";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "cars5";
+				CompositeDrawableName "carparked5";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "citybus";
+				CompositeDrawableName "citybus";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "cops";
+				CompositeDrawableName "cop";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "Black";
+				CompositeDrawableName "Black";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_00_credits_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "hoe1";
+				AnimationName "NIS_00_credits_hoe1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "hoe2";
+				AnimationName "NIS_00_credits_hoe2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "granma";
+				AnimationName "NIS_00_credits_elderly_female";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "granpa";
+				AnimationName "NIS_00_credits_elderly_male";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "pimp";
+				AnimationName "NIS_00_credits_pimp";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_00_credits_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "tonycar";
+				AnimationName "NIS_00_credits_car";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "hippy";
+				AnimationName "NIS_00_credits_hippy";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "garbage";
+				AnimationName "NIS_00_credits_garbage";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "jupiter";
+				AnimationName "NIS_00_credits_jupiter";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "sedan";
+				AnimationName "NIS_00_credits_sedan";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "wagon";
+				AnimationName "NIS_00_credits_wagon";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "cars";
+				AnimationName "NIS_00_credits_carsA";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "cars2";
+				AnimationName "NIS_00_credits_carsB";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "cars3";
+				AnimationName "NIS_00_credits_carsC";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "cars4";
+				AnimationName "NIS_00_credits_carsD";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "cars5";
+				AnimationName "NIS_00_credits_carsE";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "citybus";
+				AnimationName "NIS_00_credits_bus";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "cops";
+				AnimationName "NIS_00_credits_copcar";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "Black";
+				AnimationName "NIS_00_credits_black";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 45;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_INTRONIS1, ^[NIS_THREE_MONTHS_LATER]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 390;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_INTRONIS1, ^[NIS_SIERRA]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 390;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_INTRONIS2, ^[NIS_PRESENTS]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 600;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_INTRONIS3, ^[NIS_A]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 600;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_INTRONIS1, ^[NIS_RADICALENTERTAINMENT]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 600;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_INTRONIS2, ^[NIS_PRODUCTION]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 852;
+				ScriptFunctionCall "^scarfacetitle.pag^.SetVisible( true );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1153;
+				ScriptFunctionCall "^scarfacetitle.pag^.SetVisible( false );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1240;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS2, ^[NISCREDITS_0]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1486;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_1]\\n[NISCREDITS_2]\\n[NISCREDITS_3]\\n[NISCREDITS_4]\\n[NISCREDITS_5]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1732;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_6]\\n[NISCREDITS_7]\\n[NISCREDITS_8]\\n[NISCREDITS_9]\\n[NISCREDITS_10]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1978;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS4, ^[NISCREDITS_11]\\n[NISCREDITS_12]\\n[NISCREDITS_13]\\n[NISCREDITS_15]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 2224;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_16]\\n[NISCREDITS_17]\\n[NISCREDITS_18]\\n[NISCREDITS_19]\\n[NISCREDITS_20]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 2470;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_21]\\n[NISCREDITS_22]\\n[NISCREDITS_23]\\n[NISCREDITS_24]\\n[NISCREDITS_25]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 2716;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_26]\\n[NISCREDITS_27]\\n[NISCREDITS_28]\\n[NISCREDITS_29]\\n[NISCREDITS_30]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 2962;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_31]\\n[NISCREDITS_32]\\n[NISCREDITS_33]\\n[NISCREDITS_34]\\n[NISCREDITS_35]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 3208;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_36]\\n[NISCREDITS_37]\\n[NISCREDITS_38]\\n[NISCREDITS_39]\\n[NISCREDITS_40]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 3454;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_41]\\n[NISCREDITS_42]\\n[NISCREDITS_43]\\n[NISCREDITS_44]\\n[NISCREDITS_45]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 3700;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_46]\\n[NISCREDITS_47]\\n[NISCREDITS_48]\\n[NISCREDITS_49]\\n[NISCREDITS_50]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 3946;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS4, ^[NISCREDITS_51]\\n[NISCREDITS_52]\\n[NISCREDITS_53]\\n[NISCREDITS_54]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 4192;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_56]\\n[NISCREDITS_57]\\n[NISCREDITS_58]\\n[NISCREDITS_59]\\n[NISCREDITS_60]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 4438;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS5, ^[NISCREDITS_61]\\n[NISCREDITS_62]\\n[NISCREDITS_63]\\n[NISCREDITS_64]\\n[NISCREDITS_65]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 4714;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_CREDITS2, ^[NISCREDITS_66]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 4980;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_INTRONIS3, ^[NISCREDITS_67]^ );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 4980;
+				ScriptFunctionCall "CalloutHUD( $E_CALLOUT_INTRONIS1, ^[NISCREDITS_68]^ );";
+			};
+
+			NISDriveWorldStreamer
+			{
+				Enable 1;
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 4929;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_00_credits";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 228;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_00_credits_01^, 0, 2600 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 3099;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^vocal\\\\tony\\\\car_hit_00_19^, 0, 1200 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 16;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1851.54;
+					y 5.32574;
+					z -919.277;
+				};
+				Facing -59.1437;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "hoe1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "hoe2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "granma";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "granpa";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "pimp";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "tonycar";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "garbage";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "jupiter";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "sedan";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "hippy";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "wagon";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_00_credits";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "DestroyScroobyProject( 'scarfacetitle.prj' );";
+			};
+		};
+	};
+};

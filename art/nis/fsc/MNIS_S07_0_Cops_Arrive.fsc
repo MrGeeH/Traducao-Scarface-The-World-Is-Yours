@@ -1,0 +1,337 @@
+
+fightBank
+{
+	name "MNIS_S07_0_Cops_Arrive";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S07_0_Cops_Arrive";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 6;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S07_0_Cops_Arrive_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Pablo";
+				TemplateName "CharTemp_Pablo";
+			};
+
+			NISResourceLoader
+			{
+				Name "Boat1";
+				TemplateName "cigaretteBoatTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Boat2";
+				TemplateName "cigaretteBoatTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop1";
+				TemplateName "PoliceHeliTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop2";
+				TemplateName "PoliceHeliTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 23;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 345;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Cop1";
+				VehicleType "Helicopter";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Cop2";
+				VehicleType "Helicopter";
+				VehicleClut -1;
+			};
+
+			NISVehicleProperty
+			{
+				VehicleName "Cop1";
+				FrameBegin 0;
+				ThrustFactor 1;
+			};
+
+			NISVehicleProperty
+			{
+				VehicleName "Cop2";
+				FrameBegin 0;
+				ThrustFactor 1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Cop1";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Cop2";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Cop1";
+				AnimationName "PTRN_MNIS_S07_0_Cops_Arrive_Cop1";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Cop2";
+				AnimationName "PTRN_MNIS_S07_0_Cops_Arrive_Cop2";
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Boat1";
+				VehicleType "Boat";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Boat2";
+				VehicleType "Boat";
+				VehicleClut -1;
+			};
+
+			NISVehicleProperty
+			{
+				VehicleName "Boat1";
+				FrameBegin 0;
+				ThrustFactor 0;
+			};
+
+			NISVehicleProperty
+			{
+				VehicleName "Boat1";
+				FrameBegin 282;
+				ThrustFactor 1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Boat1";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Boat2";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Boat1";
+				AnimationName "PTRN_MNIS_S07_0_Cops_Arrive_Boat1";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Boat2";
+				AnimationName "PTRN_MNIS_S07_0_Cops_Arrive_Boat2";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Pablo";
+
+				Position
+				{
+					x -120.327;
+					y 0.130079;
+					z 587.387;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Pablo";
+				AnimationName "MNIS_S07_0_Cops_Arrive_Pablo";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 6;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Pablo";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Boat1";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Boat2";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Cop1";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Cop2";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

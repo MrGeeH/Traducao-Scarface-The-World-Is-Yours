@@ -1,0 +1,426 @@
+
+fightBank
+{
+	name "NIS_29_jimmy_boca";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_29_jimmy_boca";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis29";
+				CameraAnimationName "CAM_NIS_29_jimmy_boca_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "jimmy";
+				TemplateName "CharTemp_Boca";
+			};
+
+			NISResourceLoader
+			{
+				Name "vice1";
+				TemplateName "CharTemp_G_Henchman04";
+			};
+
+			NISResourceLoader
+			{
+				Name "vice2";
+				TemplateName "CharTemp_G_Henchman01";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 37;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "findObject(^doorWindowAGroup^).GetStatePropByIndex( 0 ).setVisible(false);";
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "jimmy";
+				newModel "jimmynisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 501.499;
+					y 10.702;
+					z -1683.16;
+				};
+				Facing -159.582;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "jimmy";
+
+				Position
+				{
+					x 501.64;
+					y 10.702;
+					z -1682.67;
+				};
+				Facing 176.951;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "vice1";
+
+				Position
+				{
+					x 501.32;
+					y 7.4947;
+					z -1682.75;
+				};
+				Facing -25.607;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "vice2";
+
+				Position
+				{
+					x 501.094;
+					y 7.4947;
+					z -1682.85;
+				};
+				Facing -6.09855;
+				Clut -1;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "hoteldoor";
+				CompositeDrawableName "door_root";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_29_jimmy_boca_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "jimmy";
+				AnimationName "NIS_29_jimmy_boca_jimmy";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "vice1";
+				AnimationName "NIS_29_jimmy_boca_vice1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "vice2";
+				AnimationName "NIS_29_jimmy_boca_vice2";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_29_jimmy_boca_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "jimmy";
+				AnimationName "EXP_NIS_29_jimmy_boca_jimmy";
+				MixerModelName "jimmynis_Face";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "hoteldoor";
+				AnimationName "NIS_29_jimmy_boca_door";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "jimmy";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "vice1";
+				WeaponTemplateName "WeaponTemplateuzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "vice2";
+				WeaponTemplateName "WeaponTemplateak47";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "jimmy";
+				IsSecondaryWeapon 0;
+				FrameBegin 1794;
+				FrameEnd 1840;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "vice1";
+				IsSecondaryWeapon 0;
+				FrameBegin 1745;
+				FrameEnd 1770;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "vice2";
+				IsSecondaryWeapon 0;
+				FrameBegin 1745;
+				FrameEnd 1770;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "vice1";
+				EffectType "ShotEffectHeavy";
+				JointName "spine_2";
+				SourceCharacterName "jimmy";
+				FrameBegin 1812;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "vice2";
+				EffectType "ShotEffectHeavy";
+				JointName "spine_2";
+				SourceCharacterName "jimmy";
+				FrameBegin 1815;
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1907;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_29_jimmy_boca";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 115;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_29_Jimmy_Boca_01^, 0, 3700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 250;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_29_Jimmy_Boca_02^, 0, 3900 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 361;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_29_Jimmy_Boca_03^, 0, 1900 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 406;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_29_Jimmy_Boca_04^, 0, 14000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1047;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_29_Jimmy_Boca_05^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1075;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_29_Jimmy_Boca_06^, 0, 5300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1285;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_29_Jimmy_Boca_07^, 0, 12000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1699;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_29_Jimmy_Boca_08^, 0, 1300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1776;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_29_Jimmy_Boca_09^, 0, 1000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 7;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 504.351;
+					y 10.429;
+					z -1686.03;
+				};
+				Facing 195;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "jimmy";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "vice1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "vice2";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_29_jimmy_boca";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

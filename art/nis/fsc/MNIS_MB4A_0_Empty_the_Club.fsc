@@ -1,0 +1,504 @@
+
+fightBank
+{
+	name "MNIS_MB4A_0_Empty_the_Club";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_MB4A_0_Empty_the_Club";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 12;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_MB4A_0_Empty_the_Club_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "VIP";
+				TemplateName "CharTemp_Busi_Man01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Fem1";
+				TemplateName "CharTemp_BC_Waitress";
+			};
+
+			NISResourceLoader
+			{
+				Name "Fem2";
+				TemplateName "CharTemp_BC_Female02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Male1";
+				TemplateName "CharTemp_BC_Male01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Male2";
+				TemplateName "CharTemp_BC_Male02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Male3";
+				TemplateName "CharTemp_BC_Male03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Male4";
+				TemplateName "CharTemp_BC_Male02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Male5";
+				TemplateName "CharTemp_Busi_Man01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_N_Henchman03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug2";
+				TemplateName "CharTemp_His_Male02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug3";
+				TemplateName "CharTemp_His_Male03";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 32;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 730;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug1";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug2";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug3";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Thug1";
+				IsSecondaryWeapon 0;
+				FrameBegin 229;
+				FrameEnd 230;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Thug1";
+				IsSecondaryWeapon 0;
+				FrameBegin 242;
+				FrameEnd 243;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x -1829.29;
+					y 5.5744;
+					z 1.54277;
+				};
+				Facing 32.3499;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug2";
+
+				Position
+				{
+					x -1829.01;
+					y 5.5744;
+					z 0.733416;
+				};
+				Facing 32.3499;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug3";
+
+				Position
+				{
+					x -1829.99;
+					y 5.5744;
+					z -1.06414;
+				};
+				Facing 32.3499;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Fem1";
+
+				Position
+				{
+					x -1821.02;
+					y 4.34111;
+					z 17.666;
+				};
+				Facing -122.525;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Fem2";
+
+				Position
+				{
+					x -1820.89;
+					y 4.34111;
+					z 15.4746;
+				};
+				Facing -163.827;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Male1";
+
+				Position
+				{
+					x -1823.1;
+					y 4.34111;
+					z 16.6004;
+				};
+				Facing -35.7849;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Male2";
+
+				Position
+				{
+					x -1820.68;
+					y 4.34111;
+					z 16.3129;
+				};
+				Facing 31.2829;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Male3";
+
+				Position
+				{
+					x -1821.16;
+					y 4.34111;
+					z 17.3663;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Male4";
+
+				Position
+				{
+					x -1819.27;
+					y 4.36197;
+					z 19.751;
+				};
+				Facing 38.8425;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Male5";
+
+				Position
+				{
+					x -1823.49;
+					y 4.34111;
+					z 18.7981;
+				};
+				Facing -8.53745;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "VIP";
+
+				Position
+				{
+					x -1837.93;
+					y 5.93377;
+					z 23.4326;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_Thug1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug2";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_Thug2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug3";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_Thug3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "VIP";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_VIP";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Fem1";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_Fem1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Fem2";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_Fem2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Male1";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_Male1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Male2";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_Male2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Male3";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_Male3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Male4";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_Male4";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Male5";
+				AnimationName "MNIS_MB4A_0_Empty_the_Club_Male5";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 12;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Fem1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Fem2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "VIP";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Male1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Male2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Male3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Male4";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Male5";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

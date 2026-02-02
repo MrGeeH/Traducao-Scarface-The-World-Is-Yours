@@ -1,0 +1,221 @@
+
+fightBank
+{
+	name "MNIS_S10_0_Rubber_Ducky_Intro";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S10_0_Rubber_Ducky_Intro";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S10_0_Rubber_Ducky_Intro_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "DB";
+				TemplateName "CharTemp_Dock_Boss";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 14;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 420;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "DB";
+				newModel "dockbossDrawable";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "";
+				FrameBegin 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -3598.44;
+					y 2.22561;
+					z -8268.47;
+				};
+				Facing 99.1713;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "DB";
+
+				Position
+				{
+					x -3597.56;
+					y 2.22912;
+					z -8267.77;
+				};
+				Facing 91.4501;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S10_0_Rubber_Ducky_Intro_Tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_MNIS_S10_0_Rubber_Ducky_Intro_Tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "DB";
+				AnimationName "MNIS_S10_0_Rubber_Ducky_Intro_DB";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^vocal\\\\dock_boss\\\\cc_rubberducky_missionintro_00_01^, 0, 14000);";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "DB";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

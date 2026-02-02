@@ -1,0 +1,265 @@
+
+fightBank
+{
+	name "NIS_167_sosa_boss_setup";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_167_sosa_boss_setup";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "NIS_167_sosa_boss_setup";
+				CameraAnimationName "CAM_NIS_167_sosa_boss_setup_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Sosa";
+				TemplateName "CharTemp_Sosa";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 19;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "Sosa";
+				newModel "sosanisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -12000.5;
+					y 32.158;
+					z -35.3561;
+				};
+				Facing -160.396;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Sosa";
+
+				Position
+				{
+					x -12001.2;
+					y 32.1161;
+					z -42.8644;
+				};
+				Facing -180;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_167_sosa_boss_setup_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Sosa";
+				AnimationName "NIS_167_sosa_boss_setup_sosa";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_167_sosa_boss_setup_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Sosa";
+				AnimationName "EXP_NIS_167_sosa_boss_setup_sosa";
+				MixerModelName "sosanis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1411;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_167_sosa_boss_setup";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 36;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_167_sosa_boss_setup_01^, 0, 5800);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 225;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_167_sosa_boss_setup_02^, 0, 3300);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 390;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_167_sosa_boss_setup_03^, 0, 5100);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 555;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_167_sosa_boss_setup_04^, 0, 4500);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 726;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_167_sosa_boss_setup_05^, 0, 19900);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1329;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_167_sosa_boss_setup_06^, 0, 2900);";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -12003.9;
+					y 32.158;
+					z -43.0656;
+				};
+				Facing 280;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Sosa";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_167_sosa_boss_setup";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

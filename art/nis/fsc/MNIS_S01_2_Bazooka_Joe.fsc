@@ -1,0 +1,213 @@
+
+fightBank
+{
+	name "MNIS_S01_2_Bazooka_Joe";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S01_2_Bazooka_Joe";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S01_2_Bazooka_Joe_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug";
+				TemplateName "CharTemp_Columbia03";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 13;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 200;
+				FadeInFrames 15;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2266.91;
+					y 15.452;
+					z -1686.64;
+				};
+				Facing -166.547;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug";
+
+				Position
+				{
+					x -2300.81;
+					y 12.8738;
+					z -1692.77;
+				};
+				Facing -103.123;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug";
+				WeaponTemplateName "WeaponTemplateBazooka";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "Thug";
+				IsSecondaryWeapon 0;
+				FrameBegin 40;
+				FrameEnd 41;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S01_2_Bazooka_Joe_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug";
+				AnimationName "MNIS_S01_2_Bazooka_Joe_Thug";
+			};
+
+			NISStatePropState
+			{
+				StatePropName "MissileExplosion";
+				StateName "damage_1";
+				FrameBegin 70;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "MissileExplosion";
+				StateName "final";
+				FrameBegin 130;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_MNIS_S01_2_Bazooka_Joe";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug";
+			};
+
+			NISStatePropState
+			{
+				StatePropName "MissileExplosion";
+				StateName "final";
+				FrameBegin 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_MNIS_S01_2_Bazooka_Joe";
+			};
+		};
+	};
+};

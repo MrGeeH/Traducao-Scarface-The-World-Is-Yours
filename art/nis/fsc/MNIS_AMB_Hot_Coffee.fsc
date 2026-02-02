@@ -1,0 +1,191 @@
+
+fightBank
+{
+	name "MNIS_AMB_Hot_Coffee";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_AMB_Hot_Coffee";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_AMB_Hot_Coffee_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Girl";
+				TemplateName "CharTemp_Hoe03";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 9;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 120;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 906.013;
+					y 3.72578;
+					z -739.215;
+				};
+				Facing -21.5864;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Girl";
+
+				Position
+				{
+					x 906.451;
+					y 3.59842;
+					z -740.91;
+				};
+				Facing -135.563;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Girl";
+				AnimationName "MNIS_AMB_Hot_Coffee_Girl";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_AMB_Hot_Coffee_Tony";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 911.14;
+					y 3.67836;
+					z -742.484;
+				};
+				Facing -28.2279;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Girl";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

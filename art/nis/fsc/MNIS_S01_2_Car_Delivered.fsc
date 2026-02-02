@@ -1,0 +1,344 @@
+
+fightBank
+{
+	name "MNIS_S01_2_Car_Delivered";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S01_2_Car_Delivered";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S01_2_Car_Delivered_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "HM1";
+				TemplateName "CharTemp_T_Henchman04";
+			};
+
+			NISResourceLoader
+			{
+				Name "HM2";
+				TemplateName "CharTemp_T_Henchman05";
+			};
+
+			NISResourceLoader
+			{
+				Name "HM3";
+				TemplateName "CharTemp_T_Henchman03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Car";
+				TemplateName "ambassadorTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 23;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 220;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car";
+				VehicleType "Car";
+				VehicleClut 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car";
+				AnimationName "MNIS_S01_2_Car_Delivered_Car";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2296.15;
+					y 13.6665;
+					z -1672.75;
+				};
+				Facing -20.9607;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "HM1";
+
+				Position
+				{
+					x -2266.34;
+					y 15.5201;
+					z -1681.24;
+				};
+				Facing -42.9124;
+				Clut 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "HM2";
+
+				Position
+				{
+					x -2266.98;
+					y 15.4518;
+					z -1680.09;
+				};
+				Facing -114.755;
+				Clut 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "HM3";
+
+				Position
+				{
+					x -2267.74;
+					y 12.7364;
+					z -1645.94;
+				};
+				Facing 67.1433;
+				Clut 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateM16Mortar";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "HM1";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "HM2";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "HM3";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S01_2_Car_Delivered_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "HM1";
+				AnimationName "MNIS_S01_2_Car_Delivered_HM1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "HM2";
+				AnimationName "MNIS_S01_2_Car_Delivered_HM2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "HM3";
+				AnimationName "MNIS_S01_2_Car_Delivered_HM3";
+			};
+
+			NISStatePropState
+			{
+				StatePropName "GarageDoor";
+				StateName "Opening";
+				FrameBegin 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_MNIS_S01_2_Car_Delivered";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 87;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S01_2_Car_Delivered_01^, 0, 1800 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 150;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S01_2_Car_Delivered_02^, 0, 1000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 7;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "HM1";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2294.5;
+					y 13.6665;
+					z -1673.5;
+				};
+				Facing -81.3381;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "HM2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "HM3";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Car";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_MNIS_S01_2_Car_Delivered";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

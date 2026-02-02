@@ -1,0 +1,276 @@
+
+fightBank
+{
+	name "NIS_170_Sosas_dead";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_170_Sosas_dead";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "NIS_170_Sosas_dead";
+				CameraAnimationName "CAM_NIS_170_Sosas_dead_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "SosaBG";
+				TemplateName "CharTemp_S_B_Guard01";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 23;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "SosaBG";
+				newModel "sosaBGnisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -12001.3;
+					y 32.1019;
+					z -30.353;
+				};
+				Facing 108.678;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "SosaBG";
+
+				Position
+				{
+					x -12012.6;
+					y 32.019;
+					z -18.4322;
+				};
+				Facing 20.478;
+				Clut -1;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "head";
+				CompositeDrawableName "Sosahead";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "table";
+				CompositeDrawableName "table";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_170_Sosas_dead_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "SosaBG";
+				AnimationName "NIS_170_Sosas_dead_sosaBG";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_170_Sosas_dead_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "SosaBG";
+				AnimationName "EXP_NIS_170_Sosas_dead_sosaBG";
+				MixerModelName "sosaBGnis_Face";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "head";
+				AnimationName "NIS_170_Sosas_dead_head";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "table";
+				AnimationName "NIS_170_Sosas_dead_table";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 166;
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1060;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_170_Sosas_dead";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 130;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_170_Sosa's_Death_01^, 0, 3000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 348;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_170_Sosa's_Death_02^, 0, 5500);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 534;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_170_Sosa's_Death_03^, 0, 2900);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 660;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_170_Sosa's_Death_04^, 0, 4000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 849;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_170_Sosa's_Death_05^, 0, 100);";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "SosaBG";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_170_Sosas_dead";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

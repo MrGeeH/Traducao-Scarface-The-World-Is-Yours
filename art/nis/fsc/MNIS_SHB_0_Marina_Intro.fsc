@@ -1,0 +1,293 @@
+
+fightBank
+{
+	name "MNIS_SHB_0_Marina_Intro";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_SHB_0_Marina_Intro";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_SHB_0_Marina_Intro_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "HM1";
+				TemplateName "CharTemp_T_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "HM2";
+				TemplateName "CharTemp_T_Henchman02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Car";
+				TemplateName "TonyCaballoTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 20;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 274;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -927.028;
+					y 2.17799;
+					z 613.94;
+				};
+				Facing -166.32;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "HM1";
+
+				Position
+				{
+					x -925.678;
+					y 1.95706;
+					z 536.442;
+				};
+				Facing -180;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "HM2";
+
+				Position
+				{
+					x -926.114;
+					y 1.98552;
+					z 535.732;
+				};
+				Facing -180;
+				Clut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car";
+				AnimationName "PTRN_MNIS_SHB_0_Marina_Intro_Car";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "HM1";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "HM2";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_SHB_0_Marina_Intro_Tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_MNIS_SHB_0_Marina_Intro_Tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "HM1";
+				AnimationName "MNIS_SHB_0_Marina_Intro_HM1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "HM2";
+				AnimationName "MNIS_SHB_0_Marina_Intro_HM2";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_SHB_0_Marina_Intro_01^, 0, 7900 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "HM1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "HM2";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

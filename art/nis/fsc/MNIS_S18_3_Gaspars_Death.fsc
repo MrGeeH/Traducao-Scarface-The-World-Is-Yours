@@ -1,0 +1,233 @@
+
+fightBank
+{
+	name "MNIS_S18_3_Gaspars_Death";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S18_3_Gaspars_Death";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S18_3_Gaspars_Death_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Gaspar";
+				TemplateName "CharTemp_Gaspar";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 16;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 5;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 390;
+				FadeInFrames 60;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -11986.9;
+					y 32.136;
+					z -32.9604;
+				};
+				Facing -116.408;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Gaspar";
+
+				Position
+				{
+					x -11983.4;
+					y 32.136;
+					z -31.5519;
+				};
+				Facing -114.325;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "MainCharacter";
+				IsSecondaryWeapon 0;
+				FrameBegin 0;
+				FrameEnd 3;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Gaspar";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_1";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 3;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "Gaspar";
+				JointName "Pelvis";
+				Damage 1;
+				FrameBegin 4;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S18_3_Gaspars_Death_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Gaspar";
+				AnimationName "MNIS_S18_3_Gaspars_Death_Gaspar";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 20;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S18_3_Gaspars_Death_in_Room_01^, 0, 2500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 123;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S18_3_Gaspars_Death_in_Room_02^, 0, 3000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 240;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S18_3_Gaspars_Death_in_Room_01^, 0, 3000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Gaspar";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

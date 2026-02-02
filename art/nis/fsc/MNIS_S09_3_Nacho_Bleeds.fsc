@@ -1,0 +1,238 @@
+
+fightBank
+{
+	name "MNIS_S09_3_Nacho_Bleeds";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S09_3_Nacho_Bleeds";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S09_3_Nacho_Bleeds_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Shark";
+				TemplateName "CharTemp_Shark";
+			};
+
+			NISResourceLoader
+			{
+				Name "Nacho";
+				TemplateName "CharTemp_Nacho";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 14;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 181;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "Nacho";
+				newModel "nachonisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Nacho";
+
+				Position
+				{
+					x 0;
+					y -1.4;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Nacho";
+				AnimationName "MNIS_S09_3_Nacho_Bleeds_Nacho";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Nacho";
+				AnimationName "EXP_MNIS_S09_3_Nacho_Bleeds_Nacho";
+				MixerModelName "nachonis_Face";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Shark";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Shark";
+				AnimationName "PTRN_MNIS_S09_3_Nacho_Bleeds_Shark";
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Splash";
+				StatePropTemplateName "AmbientFX_MNIS_Splash";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 121;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Splash";
+				StateName "idle";
+				FrameBegin 121;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Nacho";
+				EffectType "GoreBloodExplosion";
+				JointName "spine_2";
+				SourceCharacterName "Nacho";
+				FrameBegin 125;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Nacho";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Shark";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

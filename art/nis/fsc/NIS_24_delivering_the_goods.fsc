@@ -1,0 +1,265 @@
+
+fightBank
+{
+	name "NIS_24_delivering_the_goods";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_24_delivering_the_goods";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "CAM_NIS_24_delivering_the_goods";
+				CameraAnimationName "CAM_NIS_24_delivering_the_goods_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Logan";
+				TemplateName "CharTemp_Logan";
+			};
+
+			NISResourceLoader
+			{
+				Name "truckone";
+				TemplateName "delivery_vanTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 18;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "truckone";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISSwapModel
+			{
+				Character "Logan";
+				newModel "logannisDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "truckone";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Logan";
+
+				Position
+				{
+					x 131.639;
+					y 3.66369;
+					z 5.69249;
+				};
+				Facing 33.7805;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 131.639;
+					y 3.66369;
+					z 5.69249;
+				};
+				Facing 33.7805;
+				Clut -1;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "truckone";
+				AnimationName "NIS_24_delivering_the_goods_truck";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Logan";
+				AnimationName "NIS_24_delivering_the_goods_logan";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_24_delivering_the_goods_tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Logan";
+				AnimationName "EXP_NIS_24_delivering_the_goods_logan";
+				MixerModelName "logannis_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_24_delivering_the_goods_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 650;
+				FadeInFrames 25;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_24_delivering_the_goods";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 75;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_24_delivering_the_goods_01^, 0, 12500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 425;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_24_delivering_the_goods_02^, 0, 3200 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Logan";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "truckone";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_24_delivering_the_goods";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

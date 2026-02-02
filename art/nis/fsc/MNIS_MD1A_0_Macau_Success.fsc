@@ -1,0 +1,246 @@
+
+fightBank
+{
+	name "MNIS_MD1A_0_Macau_Success";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_MD1A_0_Macau_Success";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_MD1A_0_Macau_Success_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "FM";
+				TemplateName "CharTemp_FM_Macao";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 15;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 270;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "FM";
+				newModel "fmmacauDrawable";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "";
+				FrameBegin 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 441.125;
+					y 3.46589;
+					z -1511.96;
+				};
+				Facing -143.151;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "FM";
+
+				Position
+				{
+					x 442.601;
+					y 3.47659;
+					z -1509.77;
+				};
+				Facing 16.2225;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_MD1A_0_Macau_Success_Tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_MNIS_MD1A_0_Macau_Success_Tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "FM";
+				AnimationName "MNIS_MD1A_0_Macau_Success_FM";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_MNIS_MD1A_0_Macau";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MD1A_0_Macau_Success_01^, 0, 4000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 120;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MD1A_0_Macau_Success_02^, 0, 5500 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "FM";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_MNIS_MD1A_0_Macau";
+			};
+
+			NISHoldCameraPosition
+			{
+
+				Position
+				{
+					x 426.744;
+					y 5.22469;
+					z -1506.37;
+				};
+
+				Direction
+				{
+					x 0.999151;
+					y -0.0373126;
+					z -0.0174403;
+				};
+				WorldSpace 0;
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

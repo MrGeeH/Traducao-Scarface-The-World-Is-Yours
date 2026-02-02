@@ -1,0 +1,427 @@
+
+fightBank
+{
+	name "NIS_18_int_casino_est";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_18_int_casino_est";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 9;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis03";
+				CameraAnimationName "CAM_NIS_18_int_casino_est_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "singer";
+				TemplateName "CharTemp_LL01";
+			};
+
+			NISResourceLoader
+			{
+				Name "drummer";
+				TemplateName "CharTemp_LL02";
+			};
+
+			NISResourceLoader
+			{
+				Name "spin";
+				TemplateName "CharTemp_CT_Female01";
+			};
+
+			NISResourceLoader
+			{
+				Name "side";
+				TemplateName "CharTemp_CT_Male01";
+			};
+
+			NISResourceLoader
+			{
+				Name "listener";
+				TemplateName "CharTemp_LL02";
+			};
+
+			NISResourceLoader
+			{
+				Name "mad";
+				TemplateName "CharTemp_CT_Male02";
+			};
+
+			NISResourceLoader
+			{
+				Name "drunk";
+				TemplateName "CharTemp_CT_Male02";
+			};
+
+			NISResourceLoader
+			{
+				Name "waitress";
+				TemplateName "CharTemp_Bart_Female";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 25;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -3753.69;
+					y 7.12711;
+					z -8169.57;
+				};
+				Facing 53.5688;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "singer";
+
+				Position
+				{
+					x -3780.23;
+					y 6.2311;
+					z -8137.37;
+				};
+				Facing -41.6954;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "drummer";
+
+				Position
+				{
+					x -3779.04;
+					y 6.23609;
+					z -8136.03;
+				};
+				Facing -57.0098;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "spin";
+
+				Position
+				{
+					x -3777.58;
+					y 5.89526;
+					z -8143.23;
+				};
+				Facing -143.67;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "side";
+
+				Position
+				{
+					x -3776.64;
+					y 5.86456;
+					z -8145.3;
+				};
+				Facing -168.858;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "listener";
+
+				Position
+				{
+					x -3780.25;
+					y 6.26823;
+					z -8156.76;
+				};
+				Facing 46.3379;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "mad";
+
+				Position
+				{
+					x -3780.13;
+					y 6.27689;
+					z -8157.29;
+				};
+				Facing 46.8433;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "drunk";
+
+				Position
+				{
+					x -3770.66;
+					y 5.82784;
+					z -8159.67;
+				};
+				Facing 129.213;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "waitress";
+
+				Position
+				{
+					x -3762.02;
+					y 5.83564;
+					z -8155.24;
+				};
+				Facing 43.788;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_18_int_casino_est_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "singer";
+				AnimationName "NIS_18_int_casino_est_singer";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "drummer";
+				AnimationName "NIS_18_int_casino_est_drummer";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "spin";
+				AnimationName "NIS_18_int_casino_est_spin";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "side";
+				AnimationName "NIS_18_int_casino_est_side";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "listener";
+				AnimationName "NIS_18_int_casino_est_listen";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "mad";
+				AnimationName "NIS_18_int_casino_est_mad";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "drunk";
+				AnimationName "NIS_18_int_casino_est_drunk";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "waitress";
+				AnimationName "NIS_18_int_casino_est_waitress";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_18_int_casino_est_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 630;
+				FadeInFrames 25;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_18_int_casino_est";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 11;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -3753.69;
+					y 7.12711;
+					z -8169.57;
+				};
+				Facing 145;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "singer";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "drummer";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "spin";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "side";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "listener";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "mad";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "drunk";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "waitress";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_18_int_casino_est";
+			};
+		};
+	};
+};

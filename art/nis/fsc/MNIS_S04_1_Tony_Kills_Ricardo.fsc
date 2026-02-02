@@ -1,0 +1,391 @@
+
+fightBank
+{
+	name "MNIS_S04_1_Tony_Kills_Ricardo";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S04_1_Tony_Kills_Ricardo";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S04_1_Tony_Kills_Ricardo_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_G_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug2";
+				TemplateName "CharTemp_G_Henchman02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug3";
+				TemplateName "CharTemp_G_Henchman03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Ric";
+				TemplateName "CharTemp_Ricardo";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 29;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 474;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "railing";
+				CompositeDrawableName "railing";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "BloodPool";
+				CompositeDrawableName "blood_pool";
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Blood";
+				StatePropTemplateName "AmbientFX_MNIS_RicardoSplat";
+
+				Position
+				{
+					x 1252.11;
+					y 11.8957;
+					z -814.984;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Blood";
+				StateName "off";
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Blood";
+				StateName "idle";
+				FrameBegin 166;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Blood";
+				StateName "off";
+				FrameBegin 170;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Ric";
+				EffectType "BloodPool";
+				JointName "";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 166;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "Ric";
+				JointName "";
+				Damage 1;
+				FrameBegin 166;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 1233.26;
+					y 17.808;
+					z -848.1;
+				};
+				Facing -101.143;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x 1285.75;
+					y 11.8001;
+					z -820.759;
+				};
+				Facing 108.938;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug2";
+
+				Position
+				{
+					x 1284.3;
+					y 11.8001;
+					z -820.098;
+				};
+				Facing -80.1398;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug3";
+
+				Position
+				{
+					x 1284.98;
+					y 11.7881;
+					z -819.511;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Ric";
+
+				Position
+				{
+					x 1239.29;
+					y 131.954;
+					z -806.55;
+				};
+				Facing -58.0975;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug2";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S04_1_Tony_Kills_Ricardo_Tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_MNIS_S04_1_Tony_Kills_Ricardo_Tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_S04_1_Tony_Kills_Ricardo_Thug1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug2";
+				AnimationName "MNIS_S04_1_Tony_Kills_Ricardo_Thug2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug3";
+				AnimationName "MNIS_S04_1_Tony_Kills_Ricardo_Thug3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Ric";
+				AnimationName "MNIS_S04_1_Tony_Kills_Ricardo_Ric";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_MNIS_S04_1_Tony_Kills_Ricardo";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 181;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S04_1_Tony_Kills_Ricardo_01^, 0, 1100 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 296;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S04_1_Tony_Kills_Ricardo_02^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 356;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S04_1_Tony_Kills_Ricardo_03^, 0, 1700 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 7;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Ric";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_MNIS_S04_1_Tony_Kills_Ricardo";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

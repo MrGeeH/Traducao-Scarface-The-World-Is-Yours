@@ -1,0 +1,410 @@
+
+fightBank
+{
+	name "MNIS_MC1A_0_Tony_Escapes_Cops";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_MC1A_0_Tony_Escapes_Cops";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 8;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_MC1A_0_Tony_Escapes_Cops_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop1";
+				TemplateName "CharTemp_Miami_Cop01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop2";
+				TemplateName "CharTemp_Miami_Cop02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop3";
+				TemplateName "CharTemp_Miami_Cop03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Car1";
+				TemplateName "PoliceCarTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Car2";
+				TemplateName "PoliceCarTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Car3";
+				TemplateName "PoliceCarTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "TonyCar";
+				TemplateName "PoliceCarTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 27;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 319;
+				FadeInFrames 60;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car1";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car2";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car3";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "TonyCar";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car1";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car2";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car3";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "TonyCar";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car1";
+				AnimationName "MNIS_MC1A_0_Tony_Escapes_Cops_Car1";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car2";
+				AnimationName "MNIS_MC1A_0_Tony_Escapes_Cops_Car2";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car3";
+				AnimationName "MNIS_MC1A_0_Tony_Escapes_Cops_Car3";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "TonyCar";
+				AnimationName "MNIS_MC1A_0_Tony_Escapes_Cops_TonyCar";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -559.415;
+					y 18.9865;
+					z 775.652;
+				};
+				Facing 84.7613;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop1";
+
+				Position
+				{
+					x -384.045;
+					y 18.9655;
+					z 730.909;
+				};
+				Facing 103.399;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop2";
+
+				Position
+				{
+					x -356.57;
+					y 18.1454;
+					z 724.168;
+				};
+				Facing 103.399;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop3";
+
+				Position
+				{
+					x -322.028;
+					y 16.6722;
+					z 715.002;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_MC1A_0_Tony_Escapes_Cops_Tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_MNIS_MC1A_0_Tony_Escapes_Cops_Tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop1";
+				AnimationName "MNIS_MC1A_0_Tony_Escapes_Cops_Cop1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop2";
+				AnimationName "MNIS_MC1A_0_Tony_Escapes_Cops_Cop2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop3";
+				AnimationName "MNIS_MC1A_0_Tony_Escapes_Cops_Cop3";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 9;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop3";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Car1";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Car2";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Car3";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "TonyCar";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

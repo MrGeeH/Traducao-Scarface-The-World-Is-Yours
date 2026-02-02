@@ -1,0 +1,1446 @@
+
+fightBank
+{
+	name "NIS_110_cops_intervene";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_110_cops_intervene";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 22;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis110";
+				CameraAnimationName "CAM_NIS_110_cops_intervene_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "MainCharacter";
+				JointName "";
+				Damage 0.5;
+				FrameBegin 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "car";
+				TemplateName "AmbassadorTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "copter_A";
+				TemplateName "PoliceHeliTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "copter_B";
+				TemplateName "PoliceHeliTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "copter_C";
+				TemplateName "PoliceHeliTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "copcar_a";
+				TemplateName "PoliceCarTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "deavan";
+				TemplateName "DEA_vanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "swatvan";
+				TemplateName "swat_vanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "copA";
+				TemplateName "CharTemp_Swat02";
+			};
+
+			NISResourceLoader
+			{
+				Name "copB";
+				TemplateName "CharTemp_Swat01";
+			};
+
+			NISResourceLoader
+			{
+				Name "copC";
+				TemplateName "CharTemp_Swat02";
+			};
+
+			NISResourceLoader
+			{
+				Name "copE";
+				TemplateName "CharTemp_Swat02";
+			};
+
+			NISResourceLoader
+			{
+				Name "copH";
+				TemplateName "CharTemp_Swat02";
+			};
+
+			NISResourceLoader
+			{
+				Name "gangA";
+				TemplateName "CharTemp_S_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "gangB";
+				TemplateName "CharTemp_S_Henchman02";
+			};
+
+			NISResourceLoader
+			{
+				Name "gangC";
+				TemplateName "CharTemp_S_Henchman03";
+			};
+
+			NISResourceLoader
+			{
+				Name "gangD";
+				TemplateName "CharTemp_S_Henchman04";
+			};
+
+			NISResourceLoader
+			{
+				Name "gangE";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "gangF";
+				TemplateName "CharTemp_Columbia02";
+			};
+
+			NISResourceLoader
+			{
+				Name "gangG";
+				TemplateName "CharTemp_Columbia03";
+			};
+
+			NISResourceLoader
+			{
+				Name "gangH";
+				TemplateName "CharTemp_Columbia04";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 122;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "MainCharacter";
+				JointName "";
+				Damage 0.5;
+				FrameBegin 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "copter_A";
+				VehicleType "Helicopter";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "copter_B";
+				VehicleType "Helicopter";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "copter_C";
+				VehicleType "Helicopter";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "copcar_a";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "swatvan";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "deavan";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "car";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "copter_A";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "copter_B";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "copter_C";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "copcar_a";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "swatvan";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "deavan";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "car";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2160.49;
+					y 12.6596;
+					z -1732.67;
+				};
+				Facing 97.2293;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "copA";
+
+				Position
+				{
+					x -2194.58;
+					y 8.80018;
+					z -1724.27;
+				};
+				Facing -53.4045;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "copB";
+
+				Position
+				{
+					x -2195.97;
+					y 8.78563;
+					z -1724.96;
+				};
+				Facing -65.7587;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "copC";
+
+				Position
+				{
+					x -2200.07;
+					y 8.75426;
+					z -1722.63;
+				};
+				Facing 10;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "copE";
+
+				Position
+				{
+					x -2195.8;
+					y 14.7509;
+					z -1701.06;
+				};
+				Facing 10;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "copH";
+
+				Position
+				{
+					x -2192.46;
+					y 14.7087;
+					z -1704;
+				};
+				Facing -19.5234;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "gangA";
+
+				Position
+				{
+					x -2173.74;
+					y 12.6685;
+					z -1728.47;
+				};
+				Facing -61.309;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "gangB";
+
+				Position
+				{
+					x -2168.84;
+					y 12.6831;
+					z -1729.85;
+				};
+				Facing -60.8437;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "gangC";
+
+				Position
+				{
+					x -2189.29;
+					y 6.7475;
+					z -1725.35;
+				};
+				Facing -80.2697;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "gangD";
+
+				Position
+				{
+					x -2176.55;
+					y 12.581;
+					z -1725.83;
+				};
+				Facing 68.4083;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "gangE";
+
+				Position
+				{
+					x -2175.3;
+					y 12.6703;
+					z -1721.86;
+				};
+				Facing 149.398;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "gangF";
+
+				Position
+				{
+					x -2178.27;
+					y 12.6861;
+					z -1733.46;
+				};
+				Facing 27.2065;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "gangG";
+
+				Position
+				{
+					x -2175.76;
+					y 12.6861;
+					z -1721.62;
+				};
+				Facing 165.596;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "gangH";
+
+				Position
+				{
+					x -2175.99;
+					y 12.6822;
+					z -1731.83;
+				};
+				Facing -110;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "nis_110_cops_intervene_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "copA";
+				AnimationName "nis_110_cops_intervene_copA";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "copB";
+				AnimationName "nis_110_cops_intervene_copB";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "copC";
+				AnimationName "nis_110_cops_intervene_copC";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "copE";
+				AnimationName "nis_110_cops_intervene_copE";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "copH";
+				AnimationName "nis_110_cops_intervene_copH";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "gangA";
+				AnimationName "nis_110_cops_intervene_gangA";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "gangB";
+				AnimationName "nis_110_cops_intervene_gangB";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "gangC";
+				AnimationName "nis_110_cops_intervene_gangC";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "gangD";
+				AnimationName "nis_110_cops_intervene_gangD";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "gangE";
+				AnimationName "nis_110_cops_intervene_gangE";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "gangF";
+				AnimationName "nis_110_cops_intervene_gangF";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "gangG";
+				AnimationName "nis_110_cops_intervene_gangG";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "gangH";
+				AnimationName "nis_110_cops_intervene_gangH";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "copter_A";
+				AnimationName "nis_110_cops_intervene_copter_A";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "copter_B";
+				AnimationName "nis_110_cops_intervene_copter_B";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "copter_C";
+				AnimationName "nis_110_cops_intervene_copter_C";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "car";
+				AnimationName "nis_110_cops_intervene_car";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "copcar_a";
+				AnimationName "nis_110_cops_intervene_copcar1";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "swatvan";
+				AnimationName "nis_110_cops_intervene_svan";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "deavan";
+				AnimationName "nis_110_cops_intervene_dvan";
+			};
+
+			NISCameraAnimation
+			{
+				CameraAnimationName "CAM_NIS_110_cops_intervene_cam";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_nis_110_cops_intervene_tony";
+				MixerModelName "tonynisBLKsuit_Face";
+			};
+
+			NISVehicleProperty
+			{
+				VehicleName "copter_A";
+				FrameBegin 0;
+				ThrustFactor 1;
+			};
+
+			NISVehicleProperty
+			{
+				VehicleName "copter_B";
+				FrameBegin 0;
+				ThrustFactor 1;
+			};
+
+			NISVehicleProperty
+			{
+				VehicleName "copter_C";
+				FrameBegin 0;
+				ThrustFactor 1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateM16Mortar";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "copA";
+				WeaponTemplateName "WeaponTemplateM16";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "copA";
+				WeaponTemplateName "WeaponTemplateSniper";
+				FrameBegin 301;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "copB";
+				WeaponTemplateName "WeaponTemplateSniper";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "copC";
+				WeaponTemplateName "WeaponTemplateSniper";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "copC";
+				WeaponTemplateName "WeaponTemplateM16";
+				FrameBegin 211;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "copE";
+				WeaponTemplateName "WeaponTemplateM16";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "copH";
+				WeaponTemplateName "WeaponTemplateShotgun";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "gangA";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "gangB";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "gangC";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "gangD";
+				WeaponTemplateName "WeaponTemplateShotgun";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "gangE";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "gangF";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "gangG";
+				WeaponTemplateName "WeaponTemplateDesertEagle";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "gangH";
+				WeaponTemplateName "WeaponTemplateColt45";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "MainCharacter";
+				IsSecondaryWeapon 0;
+				FrameBegin 101;
+				FrameEnd 137;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "copA";
+				IsSecondaryWeapon 0;
+				FrameBegin 158;
+				FrameEnd 211;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "copA";
+				IsSecondaryWeapon 0;
+				FrameBegin 424;
+				FrameEnd 428;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "gangA";
+				IsSecondaryWeapon 0;
+				FrameBegin 93;
+				FrameEnd 103;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "gangB";
+				IsSecondaryWeapon 0;
+				FrameBegin 90;
+				FrameEnd 103;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "gangC";
+				IsSecondaryWeapon 0;
+				FrameBegin 135;
+				FrameEnd 156;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "gangC";
+				IsSecondaryWeapon 0;
+				FrameBegin 135;
+				FrameEnd 156;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "copB";
+				IsSecondaryWeapon 0;
+				FrameBegin 181;
+				FrameEnd 188;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "copB";
+				IsSecondaryWeapon 0;
+				FrameBegin 424;
+				FrameEnd 428;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "copC";
+				IsSecondaryWeapon 0;
+				FrameBegin 211;
+				FrameEnd 220;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "copC";
+				IsSecondaryWeapon 0;
+				FrameBegin 225;
+				FrameEnd 232;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "copC";
+				IsSecondaryWeapon 0;
+				FrameBegin 240;
+				FrameEnd 246;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "gangE";
+				IsSecondaryWeapon 0;
+				FrameBegin 350;
+				FrameEnd 385;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "gangF";
+				IsSecondaryWeapon 0;
+				FrameBegin 350;
+				FrameEnd 400;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "gangG";
+				IsSecondaryWeapon 0;
+				FrameBegin 331;
+				FrameEnd 344;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "gangH";
+				IsSecondaryWeapon 0;
+				FrameBegin 331;
+				FrameEnd 375;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "MainCharacter";
+				EffectType "ShotEffectHeavy";
+				JointName "Clavicle_L";
+				SourceCharacterName "gangA";
+				FrameBegin 110;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "MainCharacter";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "gangA";
+				FrameBegin 116;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "gangC";
+				EffectType "Headshot";
+				JointName "Head";
+				SourceCharacterName "copA";
+				FrameBegin 155;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "gangC";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "copA";
+				FrameBegin 155;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "gangG";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "copA";
+				FrameBegin 349;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "gangG";
+				EffectType "ShotEffectHeavy";
+				JointName "Clavicle_R";
+				SourceCharacterName "copA";
+				FrameBegin 358;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "gangG";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "copA";
+				FrameBegin 368;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "gangD";
+				EffectType "ShotEffectHeavy";
+				JointName "Spine_2";
+				SourceCharacterName "copA";
+				FrameBegin 364;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "gangF";
+				EffectType "Headshot";
+				JointName "Head";
+				SourceCharacterName "copA";
+				FrameBegin 446;
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Burn";
+				StatePropTemplateName "AmbientFx_MNIS_MansionBurning";
+
+				Position
+				{
+					x -2222.42;
+					y 20.643;
+					z -1715.48;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Burn";
+				StateName "idle";
+				FrameBegin 0;
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Burn";
+				StatePropTemplateName "AmbientFx_MNIS_MansionBurning";
+
+				Position
+				{
+					x -2224.74;
+					y 20.643;
+					z -1726.53;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Burn";
+				StateName "idle";
+				FrameBegin 0;
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Burn";
+				StatePropTemplateName "AmbientFx_MNIS_MansionBurning";
+
+				Position
+				{
+					x -2209.71;
+					y 19.983;
+					z -1737.33;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Burn";
+				StateName "idle";
+				FrameBegin 0;
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Burn";
+				StatePropTemplateName "AmbientFx_MNIS_MansionBurning";
+
+				Position
+				{
+					x -2204.65;
+					y 19.4211;
+					z -1705.4;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Burn";
+				StateName "idle";
+				FrameBegin 0;
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Burn";
+				StatePropTemplateName "AmbientFx_MNIS_MansionBurning";
+
+				Position
+				{
+					x -2203.16;
+					y 19.5198;
+					z -1700.19;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Burn";
+				StateName "idle";
+				FrameBegin 0;
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Burn";
+				StatePropTemplateName "AmbientFx_MNIS_MansionBurning";
+
+				Position
+				{
+					x -2217.99;
+					y 15.5246;
+					z -1722.13;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Burn";
+				StateName "idle";
+				FrameBegin 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1140;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_110_cops_intervene";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 30;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_110_cops_intervene_01^, 0, 2000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 45;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_110_cops_intervene_02^, 0, 2000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 189;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_110_cops_intervene_03^, 0, 3200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 390;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_110_cops_intervene_04^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 630;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_110_cops_intervene_05^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 712;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_110_cops_intervene_06^, 0, 800 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 750;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_110_cops_intervene_07^, 0, 1500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 800;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_110_cops_intervene_08^, 0, 8500 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 25;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "MainCharacter";
+				JointName "";
+				Damage 0.5;
+				FrameBegin 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "copA";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "copB";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "copC";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "copE";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "copH";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "gangA";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "gangB";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "gangC";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "gangD";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "gangE";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "gangF";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "gangG";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "gangH";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "copter_A";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "copter_B";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "copter_C";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "copcar_a";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "swatvan";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "deavan";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "car";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_110_cops_intervene";
+			};
+
+			NISHoldCameraPosition
+			{
+
+				Position
+				{
+					x -2178.82;
+					y 14.8219;
+					z -1729;
+				};
+
+				Direction
+				{
+					x -0.982601;
+					y 0.0568957;
+					z 0.176798;
+				};
+				WorldSpace 0;
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

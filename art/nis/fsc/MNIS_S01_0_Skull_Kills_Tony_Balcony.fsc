@@ -1,0 +1,259 @@
+
+fightBank
+{
+	name "MNIS_S01_0_Skull_Kills_Tony_Balcony";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S01_0_Skull_Kills_Tony_Balcony";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S01_0_Skull_Kills_Tony_Balcony_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "SkullNIS";
+				TemplateName "CharTemp_Skull";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 17;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 30;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 380;
+				FadeInFrames 90;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2228.47;
+					y 19.0365;
+					z -1701.08;
+				};
+				Facing 107.81;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "SkullNIS";
+
+				Position
+				{
+					x -2223.92;
+					y 19.0078;
+					z -1701.65;
+				};
+				Facing 111.435;
+				Clut -1;
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Splash";
+				StatePropTemplateName "AmbientFX_MNIS_SplashTony";
+
+				Position
+				{
+					x -2231.35;
+					y 14.7808;
+					z -1700.2;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 264;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Splash";
+				StateName "idle";
+				FrameBegin 265;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "SkullNIS";
+				WeaponTemplateName "WeaponTemplateShotgun";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "SkullNIS";
+				IsSecondaryWeapon 0;
+				FrameBegin 165;
+				FrameEnd 166;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "MainCharacter";
+				EffectType "BloodPool";
+				JointName "";
+				SourceCharacterName "Skull";
+				FrameBegin 265;
+			};
+
+			NISFade
+			{
+				FrameBegin 170;
+				FadeInFrames 0;
+				DurationFrames 2;
+				FadeOutFrames 15;
+				Red 255;
+				Green 255;
+				Blue 255;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S01_0_Skull_Kills_Tony_Balcony_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "SkullNIS";
+				AnimationName "MNIS_S01_0_Skull_Kills_Tony_Balcony_Skull";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_MNIS_S01_0_Skull_Kills_Tony_Balcony_Tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_MNIS_S01_0_Skull_Kills_Tony_Balcony";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "SkullNIS";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_MNIS_S01_0_Skull_Kills_Tony_Balcony";
+			};
+		};
+	};
+};

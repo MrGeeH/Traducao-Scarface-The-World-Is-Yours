@@ -1,0 +1,384 @@
+
+fightBank
+{
+	name "NIS_03_sheffield";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_03_sheffield";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis03";
+				CameraAnimationName "CAM_NIS_03_sheffield_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Sheffield";
+				TemplateName "CharTemp_Sheffield";
+			};
+
+			NISResourceLoader
+			{
+				Name "FF04";
+				TemplateName "CharTemp_Sheffield_Babe";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 31;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "FF04";
+				newModel "sbabenisDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "Sheffield";
+				newModel "sheffieldnisDrawable";
+			};
+
+			NISCameraAnimation
+			{
+				CameraAnimationName "CAM_NIS_03_sheffield_cam";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1814.2;
+					y 5.00934;
+					z 7.13926;
+				};
+				Facing -124.739;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "FF04";
+
+				Position
+				{
+					x -1814.29;
+					y 4.90375;
+					z 6.59346;
+				};
+				Facing -117.946;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Sheffield";
+
+				Position
+				{
+					x -1814.29;
+					y 4.90375;
+					z 6.59346;
+				};
+				Facing -117.946;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_03_sheffield_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "FF04";
+				AnimationName "NIS_03_sheffield_sbabe";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Sheffield";
+				AnimationName "NIS_03_sheffield_sheffield";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_03_sheffield_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "FF04";
+				AnimationName "EXP_NIS_03_sheffield_sbabe";
+				MixerModelName "sbabenis_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Sheffield";
+				AnimationName "EXP_NIS_03_sheffield_sheffield";
+				MixerModelName "sheffieldnis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 2505;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_03_sheffield";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_01^, 0, 2000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 75;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_02^, 0, 1900 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 123;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_03^, 0, 2800 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 187;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_04^, 0, 3500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 277;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_05^, 0, 2700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 345;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_06^, 0, 3500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 414;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_07^, 0, 2700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 510;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_08^, 0, 17300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1024;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_09^, 0, 7800 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1269;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_10^, 0, 12500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1680;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_11^, 0, 5100 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1850;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_12^, 0, 16700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 2330;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_03_sheffield_13^, 0, 6000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 8;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1815.3;
+					y 5.00934;
+					z 8.73137;
+				};
+				Facing -15;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Sheffield";
+
+				Position
+				{
+					x -1814.4;
+					y 4.90375;
+					z 6.82095;
+				};
+				Facing -117.946;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "FF04";
+
+				Position
+				{
+					x -1814.17;
+					y 4.90375;
+					z 6.90476;
+				};
+				Facing -117.946;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "FF04";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Sheffield";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_03_sheffield";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

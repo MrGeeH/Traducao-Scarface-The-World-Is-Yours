@@ -1,0 +1,401 @@
+
+fightBank
+{
+	name "MNIS_AMB_Tony_Beaten_by_Hoes";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_AMB_Tony_Beaten_by_Hoes";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_AMB_Tony_Beaten_by_Gang_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_Hoe01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug2";
+				TemplateName "CharTemp_Hoe02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug3";
+				TemplateName "CharTemp_Hoe03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug4";
+				TemplateName "CharTemp_HeShe";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 26;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 733;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 0;
+					y 0.1;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x 0;
+					y 0.1;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug2";
+
+				Position
+				{
+					x 0;
+					y -5;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug3";
+
+				Position
+				{
+					x 0;
+					y -5;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug4";
+
+				Position
+				{
+					x 0;
+					y -5;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Gang_Tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_MNIS_AMB_Tony_Beaten_by_Gang_Tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Gang_Thug1";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug1";
+				WeaponTemplateName "WeaponTemplateMetalPipe";
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug2";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Gang_Thug2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug3";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Gang_Thug3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug4";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Gang_Thug4";
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Piss";
+				StatePropTemplateName "AmbientFx_MNIS_PeeStream";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+
+				Direction
+				{
+					x -1;
+					y 0;
+					z 1;
+				};
+				FrameBegin 0;
+			};
+
+			NISCharacterAttach
+			{
+				CharacterName "MainCharacter";
+				ObjectName "Piss";
+				CharacterJointName "right_hand_attach";
+
+				OffsetPosition
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+
+				OffsetDirection
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				Detach 0;
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Piss";
+				StateName "off";
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Piss";
+				StateName "idle";
+				FrameBegin 335;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Piss";
+				StateName "off";
+				FrameBegin 470;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "MainCharacter";
+				JointName "";
+				Damage 0.25;
+				FrameBegin 150;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_AMB_Tony_Beaten_by_Hoes_01^, 0, 9000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 300;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_AMB_Tony_Beaten_by_Hoes_02^, 0, 2500 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 8;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug4";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

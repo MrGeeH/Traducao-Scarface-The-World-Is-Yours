@@ -1,0 +1,355 @@
+
+fightBank
+{
+	name "MNIS_SHC_0_Rail_Yard_Intro";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_SHC_0_Rail_Yard_Intro";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 6;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_SHC_0_Rail_Yard_Intro_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "HM1";
+				TemplateName "CharTemp_T_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "HM2";
+				TemplateName "CharTemp_T_Henchman02";
+			};
+
+			NISResourceLoader
+			{
+				Name "HM3";
+				TemplateName "CharTemp_T_Henchman03";
+			};
+
+			NISResourceLoader
+			{
+				Name "HM4";
+				TemplateName "CharTemp_T_Henchman04";
+			};
+
+			NISResourceLoader
+			{
+				Name "Car";
+				TemplateName "TonyLightningTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 24;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 324;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 684.376;
+					y 3.61084;
+					z -344.691;
+				};
+				Facing -154.743;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "HM1";
+
+				Position
+				{
+					x 711.916;
+					y 3.64962;
+					z -387.565;
+				};
+				Facing 136.94;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "HM2";
+
+				Position
+				{
+					x 711.555;
+					y 3.64247;
+					z -387.871;
+				};
+				Facing 136.94;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "HM3";
+
+				Position
+				{
+					x 711.418;
+					y 3.65098;
+					z -386.972;
+				};
+				Facing 136.94;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "HM4";
+
+				Position
+				{
+					x 711.011;
+					y 3.64186;
+					z -387.344;
+				};
+				Facing 136.94;
+				Clut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car";
+
+				Position
+				{
+					x 0;
+					y -0.05;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car";
+				AnimationName "PTRN_MNIS_SHC_0_Rail_Yard_Intro_Car";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "HM1";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "HM2";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "HM3";
+				WeaponTemplateName "WeaponTemplateUzi";
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_SHC_0_Rail_Yard_Intro_Tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_MNIS_SHC_0_Rail_Yard_Intro_Tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "HM1";
+				AnimationName "MNIS_SHC_0_Rail_Yard_Intro_HM1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "HM2";
+				AnimationName "MNIS_SHC_0_Rail_Yard_Intro_HM2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "HM3";
+				AnimationName "MNIS_SHC_0_Rail_Yard_Intro_HM3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "HM4";
+				AnimationName "MNIS_SHC_0_Rail_Yard_Intro_HM4";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 15;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_SHC_0_Rail_Yard_Intro_01^, 0, 10800 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 7;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "HM1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "HM2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "HM3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "HM4";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

@@ -1,0 +1,299 @@
+
+fightBank
+{
+	name "MNIS_S18_1_Sheffields_Death_Rifle";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S18_1_Sheffields_Death_Rifle";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S18_1_Sheffields_Death_Rifle_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0.1;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Shef";
+				TemplateName "CharTemp_Sheffield";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 22;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 270;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "Shef";
+				newModel "sheffieldnisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -12002.1;
+					y 38.1919;
+					z 32.0003;
+				};
+				Facing 165.506;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Shef";
+
+				Position
+				{
+					x -12002;
+					y 38.1761;
+					z 32.8027;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponFire
+			{
+				CharacterName "MainCharacter";
+				IsSecondaryWeapon 0;
+				FrameBegin 60;
+				FrameEnd 63;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Shef";
+				EffectType "GoreBloodExplosion";
+				JointName "head";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 62;
+			};
+
+			NISCharacterEffect
+			{
+				CharacterName "Shef";
+				EffectType "BloodPool";
+				JointName "";
+				SourceCharacterName "MainCharacter";
+				FrameBegin 62;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "Shef";
+				JointName "head";
+				Damage 1;
+				FrameBegin 62;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "Shef";
+				JointName "neck";
+				Damage 0.75;
+				FrameBegin 62;
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "Shef";
+				JointName "spine_2";
+				Damage 0.5;
+				FrameBegin 62;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S18_1_Sheffields_Death_Rifle_Tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_MNIS_S18_1_Sheffields_Death_Rifle_Tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Shef";
+				AnimationName "MNIS_S18_1_Sheffields_Death_Rifle_Shef";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Shef";
+				AnimationName "EXP_MNIS_S18_1_Sheffields_Death_Rifle_Shef";
+				MixerModelName "sheffieldnis_Face";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S18_1_Sheffields_Death_01^, 0, 1800 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 140;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S18_1_Sheffields_Death_02^, 0, 2000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -12002;
+					y 38.1919;
+					z 30.3805;
+				};
+				Facing 90.1483;
+				Clut -1;
+			};
+
+			NISSwapModel
+			{
+				Character "Shef";
+				newModel "sheffieldDrawable";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

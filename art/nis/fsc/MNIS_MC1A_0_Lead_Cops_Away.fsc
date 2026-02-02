@@ -1,0 +1,426 @@
+
+fightBank
+{
+	name "MNIS_MC1A_0_Lead_Cops_Away";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_MC1A_0_Lead_Cops_Away";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 8;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_MC1A_0_Lead_Cops_Away_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop1";
+				TemplateName "CharTemp_Miami_Cop01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop2";
+				TemplateName "CharTemp_Miami_Cop02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop3";
+				TemplateName "CharTemp_Miami_Cop03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop4";
+				TemplateName "CharTemp_Miami_Cop04";
+			};
+
+			NISResourceLoader
+			{
+				Name "TonyCar";
+				TemplateName "PoliceCarTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Car1";
+				TemplateName "PoliceCarTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Car2";
+				TemplateName "PoliceCarTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 30;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 527;
+				FadeInFrames 15;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "TonyCar";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car1";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Car2";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "TonyCar";
+
+				Position
+				{
+					x 0;
+					y -0.05;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car1";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Car2";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "TonyCar";
+				AnimationName "MNIS_MC1A_0_Lead_Cops_Away_TonyCar";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car1";
+				AnimationName "MNIS_MC1A_0_Lead_Cops_Away_Car1";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Car2";
+				AnimationName "MNIS_MC1A_0_Lead_Cops_Away_Car2";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 902.456;
+					y 3.6186;
+					z -730.64;
+				};
+				Facing -30.945;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop1";
+
+				Position
+				{
+					x 902.778;
+					y 3.66375;
+					z -732.582;
+				};
+				Facing -32.2779;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop2";
+
+				Position
+				{
+					x 902.325;
+					y 3.66858;
+					z -733.063;
+				};
+				Facing -33.6099;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop3";
+
+				Position
+				{
+					x 902.788;
+					y 3.65058;
+					z -734.555;
+				};
+				Facing 150.952;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop4";
+
+				Position
+				{
+					x 903.33;
+					y 3.66858;
+					z -733.973;
+				};
+				Facing 152.573;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_MC1A_0_Lead_Cops_Away_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop1";
+				AnimationName "MNIS_MC1A_0_Lead_Cops_Away_Cop1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop2";
+				AnimationName "MNIS_MC1A_0_Lead_Cops_Away_Cop2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop3";
+				AnimationName "MNIS_MC1A_0_Lead_Cops_Away_Cop3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop4";
+				AnimationName "MNIS_MC1A_0_Lead_Cops_Away_Cop4";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MC1A_0_Lead_Cops_Away_01^, 0, 1500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 51;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MC1A_0_Lead_Cops_Away_02^, 0, 1600 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 339;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MC1A_0_Lead_Cops_Away_03^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 400;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MC1A_0_Lead_Cops_Away_04^, 0, 1400 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 429;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MC1A_0_Lead_Cops_Away_05^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 459;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_MC1A_0_Lead_Cops_Away_06^, 0, 1700 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 9;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop4";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "TonyCar";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Car1";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Car2";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

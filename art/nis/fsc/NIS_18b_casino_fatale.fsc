@@ -1,0 +1,426 @@
+
+fightBank
+{
+	name "NIS_18b_casino_fatale";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_18b_casino_fatale";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis03";
+				CameraAnimationName "CAM_NIS_18b_casino_fatale_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "nacho";
+				TemplateName "CharTemp_Nacho";
+			};
+
+			NISResourceLoader
+			{
+				Name "neve";
+				TemplateName "CharTemp_FF01";
+			};
+
+			NISResourceLoader
+			{
+				Name "left";
+				TemplateName "CharTemp_N_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "right";
+				TemplateName "CharTemp_N_Henchman03";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 36;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "neve";
+				newModel "nevenisDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "nacho";
+				newModel "nachonisDrawable";
+			};
+
+			NISCameraAnimation
+			{
+				CameraAnimationName "CAM_NIS_18b_casino_fatale_cam";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -3780.19;
+					y 5.86123;
+					z -8149.91;
+				};
+				Facing -23.3473;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "neve";
+
+				Position
+				{
+					x -3780.19;
+					y 5.89195;
+					z -8149.91;
+				};
+				Facing -23.3469;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "nacho";
+
+				Position
+				{
+					x -3788.79;
+					y 10.9936;
+					z -8135.56;
+				};
+				Facing -34.0799;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "left";
+
+				Position
+				{
+					x -3788.18;
+					y 10.9932;
+					z -8135.83;
+				};
+				Facing -34.0803;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "right";
+
+				Position
+				{
+					x -3788.77;
+					y 10.9932;
+					z -8136.22;
+				};
+				Facing -34.0803;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_18b_casino_fatale_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "neve";
+				AnimationName "NIS_18b_casino_fatale_neve";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "nacho";
+				AnimationName "NIS_18b_casino_fatale_nacho";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "left";
+				AnimationName "NIS_18b_casino_fatale_left";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "right";
+				AnimationName "NIS_18b_casino_fatale_right";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_18b_casino_fatale_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "neve";
+				AnimationName "EXP_NIS_18b_casino_fatale_neve";
+				MixerModelName "nevenis_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "nacho";
+				AnimationName "EXP_NIS_18b_casino_fatale_nacho";
+				MixerModelName "nachonis_Face";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "left";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "right";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1655;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_18b_casino_fatale";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 24;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_01^, 0, 3200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 115;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_02^, 0, 3600 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 240;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_03^, 0, 1900 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 288;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_04^, 0, 4900 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 458;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_05^, 0, 8300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 726;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_06^, 0, 2300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 798;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_07^, 0, 2600 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 885;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_08^, 0, 1200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 930;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_09^, 0, 1400 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 984;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_10^, 0, 4800 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1170;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_11^, 0, 13200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1610;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_18b_casino_fatale_12^, 0, 1000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 8;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -3760.49;
+					y 10.7612;
+					z -8173.4;
+				};
+				Facing 140;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "neve";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "nacho";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "left";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "right";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_18b_casino_fatale";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

@@ -1,0 +1,272 @@
+
+fightBank
+{
+	name "NIS_32_hotel_lobby";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_32_hotel_lobby";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "NIS_32_hotel_lobby";
+				CameraAnimationName "CAM_NIS_32_hotel_lobby_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "dude";
+				TemplateName "CharTemp_Hotelclerk";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 20;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "dude";
+				newModel "clerknisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 1221.44;
+					y 8.02722;
+					z -803.237;
+				};
+				Facing 112.667;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "dude";
+
+				Position
+				{
+					x 1221.36;
+					y 7.86824;
+					z -803.336;
+				};
+				Facing 112.667;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_32_hotel_lobby_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "dude";
+				AnimationName "NIS_32_hotel_lobby_clerk";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_32_hotel_lobby_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "dude";
+				AnimationName "EXP_NIS_32_hotel_lobby_clerk";
+				MixerModelName "clerknis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 430;
+				FadeInFrames 2;
+				DurationFrames 2;
+				FadeOutFrames 2;
+				Red 255;
+				Green 255;
+				Blue 255;
+			};
+
+			NISFade
+			{
+				FrameBegin 488;
+				FadeInFrames 2;
+				DurationFrames 2;
+				FadeOutFrames 2;
+				Red 255;
+				Green 255;
+				Blue 255;
+			};
+
+			NISFade
+			{
+				FrameBegin 543;
+				FadeInFrames 2;
+				DurationFrames 2;
+				FadeOutFrames 2;
+				Red 255;
+				Green 255;
+				Blue 255;
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 625;
+				FadeInFrames 25;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_32_hotel_lobby";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 60;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_32_hotel_lobby_01^, 0, 3000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 165;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_32_hotel_lobby_02^, 0, 4000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 276;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_32_hotel_lobby_03^, 0, 4500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 468;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_32_hotel_lobby_04^, 0, 4600 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "dude";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_32_hotel_lobby";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

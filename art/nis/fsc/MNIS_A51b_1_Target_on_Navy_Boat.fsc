@@ -1,0 +1,264 @@
+
+fightBank
+{
+	name "MNIS_A51b_1_Target_on_Navy_Boat";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_A51b_1_Target_on_Navy_Boat";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_A51b_1_Target_on_Navy_Boat_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cptn";
+				TemplateName "CharTemp_CGuard01";
+			};
+
+			NISResourceLoader
+			{
+				Name "SFBoat";
+				TemplateName "SportFishingBoatTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "CGBoat";
+				TemplateName "CoastGuardBoatTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 15;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 263;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "SFBoat";
+				VehicleType "Boat";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "CGBoat";
+				VehicleType "Boat";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "SFBoat";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "CGBoat";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "SFBoat";
+				AnimationName "PTRN_MNIS_A51b_1_Target_on_Navy_Boat_SFBoat";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "CGBoat";
+				AnimationName "PTRN_MNIS_A51b_1_Target_on_Navy_Boat_CGBoat";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cptn";
+
+				Position
+				{
+					x -3963.85;
+					y 2.1805;
+					z -6856.15;
+				};
+				Facing 96.1123;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x -3964.14;
+					y 1.35532;
+					z -6854.35;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cptn";
+				AnimationName "MNIS_A51b_1_Target_on_Navy_Boat_Cptn";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_A51b_1_Target_on_Navy_Boat_Thug1";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cptn";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "CGBoat";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "SFBoat";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

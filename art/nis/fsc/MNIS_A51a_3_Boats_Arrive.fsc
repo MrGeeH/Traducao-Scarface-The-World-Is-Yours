@@ -1,0 +1,439 @@
+
+fightBank
+{
+	name "MNIS_A51a_3_Boats_Arrive";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_A51a_3_Boats_Arrive";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 9;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_A51a_3_Boats_Arrive_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug1";
+				TemplateName "CharTemp_Columbia01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug2";
+				TemplateName "CharTemp_Columbia02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug3";
+				TemplateName "CharTemp_Columbia03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug4";
+				TemplateName "CharTemp_Pirate01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug5";
+				TemplateName "CharTemp_Columbia05";
+			};
+
+			NISResourceLoader
+			{
+				Name "Thug6";
+				TemplateName "CharTemp_Columbia04";
+			};
+
+			NISResourceLoader
+			{
+				Name "Boat1";
+				TemplateName "ColombianAttackBoatTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Boat2";
+				TemplateName "ColombianAttackBoatTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 29;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 100;
+				FadeInFrames 15;
+				DurationFrames 5;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 260;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug1";
+
+				Position
+				{
+					x -3437.87;
+					y 0.434756;
+					z -8319.12;
+				};
+				Facing 121.372;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug2";
+
+				Position
+				{
+					x -3428.42;
+					y 0.434756;
+					z -8312.52;
+				};
+				Facing 124.877;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug3";
+
+				Position
+				{
+					x -3437.2;
+					y -0.520404;
+					z -8320.82;
+				};
+				Facing 23.7978;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug4";
+
+				Position
+				{
+					x -3438.83;
+					y -0.564542;
+					z -8318.51;
+				};
+				Facing 121.372;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug5";
+
+				Position
+				{
+					x -3429.56;
+					y 0.384341;
+					z -8313.35;
+				};
+				Facing 124.877;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Thug6";
+
+				Position
+				{
+					x -3428.59;
+					y 0.251437;
+					z -8312.25;
+				};
+				Facing 104.909;
+				Clut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Boat1";
+				VehicleType "Boat";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Boat2";
+				VehicleType "Boat";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Boat1";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Boat2";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Boat1";
+				AnimationName "MNIS_A51a_3_Boats_Arrive_Boat1";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Boat2";
+				AnimationName "MNIS_A51a_3_Boats_Arrive_Boat2";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug3";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug4";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug5";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "Thug6";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug1";
+				AnimationName "MNIS_A51a_3_Boats_Arrive_Thug1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug2";
+				AnimationName "MNIS_A51a_3_Boats_Arrive_Thug2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug3";
+				AnimationName "MNIS_A51a_3_Boats_Arrive_Thug3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug4";
+				AnimationName "MNIS_A51a_3_Boats_Arrive_Thug4";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug5";
+				AnimationName "MNIS_A51a_3_Boats_Arrive_Thug5";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Thug6";
+				AnimationName "MNIS_A51a_3_Boats_Arrive_Thug6";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 218;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_A51a_3_Boats_Arrive_01^, 0, 1200 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 10;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug4";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug5";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Thug6";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Boat1";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Boat2";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

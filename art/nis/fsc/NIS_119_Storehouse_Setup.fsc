@@ -1,0 +1,317 @@
+
+fightBank
+{
+	name "NIS_119_Storehouse_Setup";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_119_Storehouse_Setup";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 1;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "NIS_119_Storehouse_Setup";
+				CameraAnimationName "CAM_NIS_119_Storehouse_Setup_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 31;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2210.9;
+					y 19.4208;
+					z -1704.55;
+				};
+				Facing 99.1073;
+				Clut -1;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "paperA";
+				CompositeDrawableName "paperA_joint1";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "paperB";
+				CompositeDrawableName "joint1";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "tapeA";
+				CompositeDrawableName "policetapeA";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "tapeB";
+				CompositeDrawableName "policetapeB";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "tapeD";
+				CompositeDrawableName "policetapeD";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "speaker";
+				CompositeDrawableName "speakerphone";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "paperpile";
+				CompositeDrawableName "paperpile";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_119_Storehouse_Setup_tony";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_119_Storehouse_Setup_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "paperA";
+				AnimationName "NIS_119_Storehouse_Setup_paperA";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "paperB";
+				AnimationName "NIS_119_Storehouse_Setup_paperB";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "tapeA";
+				AnimationName "NIS_119_Storehouse_Setup_policeA";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "tapeB";
+				AnimationName "NIS_119_Storehouse_Setup_policeB";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "tapeD";
+				AnimationName "NIS_119_Storehouse_Setup_policeD";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "speaker";
+				AnimationName "NIS_119_Storehouse_Setup_speaker";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "paperpile";
+				AnimationName "NIS_119_Storehouse_Setup_pile";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1785;
+				FadeInFrames 25;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_119_Storehouse_Setup";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 564;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_119_Storehouse_Setup_01^, 0, 1000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 585;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_119_Storehouse_Setup_02^, 0, 1500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 607;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_119_Storehouse_Setup_03^, 0, 1750 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 680;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_119_Storehouse_Setup_04^, 0, 14750 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1110;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_119_Storehouse_Setup_05^, 0, 1300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1125;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_119_Storehouse_Setup_06^, 0, 3500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1260;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_119_Storehouse_Setup_07^, 0, 11000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1650;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_119_Storehouse_Setup_08^, 0, 3500 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2208.87;
+					y 19.4208;
+					z -1703.1;
+				};
+				Facing -80;
+				Clut -1;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_119_Storehouse_Setup";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

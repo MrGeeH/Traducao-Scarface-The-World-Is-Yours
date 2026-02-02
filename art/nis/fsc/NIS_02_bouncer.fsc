@@ -1,0 +1,370 @@
+
+fightBank
+{
+	name "NIS_02_bouncer";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_02_bouncer";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis02";
+				CameraAnimationName "CAM_NIS_02_bouncer_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "BC_Bouncer";
+				TemplateName "CharTemp_BC_Bouncer";
+			};
+
+			NISResourceLoader
+			{
+				Name "Guy";
+				TemplateName "CharTemp_BC_Male01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Girl1";
+				TemplateName "CharTemp_BC_Female01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Girl2";
+				TemplateName "CharTemp_BC_Female02";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 27;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "BC_Bouncer";
+				newModel "bouncernisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1828.35;
+					y 5.63604;
+					z -2.80887;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "BC_Bouncer";
+
+				Position
+				{
+					x -1828.22;
+					y 5.62432;
+					z -2.57523;
+				};
+				Facing 19.6942;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Guy";
+
+				Position
+				{
+					x -1820.71;
+					y 4.22182;
+					z 16.9541;
+				};
+				Facing 91.9085;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Girl2";
+
+				Position
+				{
+					x -1822;
+					y 4.24776;
+					z 16.7881;
+				};
+				Facing -114.632;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Girl1";
+
+				Position
+				{
+					x -1822.62;
+					y 4.69556;
+					z 14.4167;
+				};
+				Facing -59.245;
+				Clut -1;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "platter";
+				CompositeDrawableName "platter";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_02_bouncer_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "BC_Bouncer";
+				AnimationName "NIS_02_bouncer_bouncer";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Guy";
+				AnimationName "NIS_02_bouncer_guy";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Girl1";
+				AnimationName "NIS_02_bouncer_sbabe";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Girl2";
+				AnimationName "NIS_02_bouncer_sbabe2";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_02_bouncer_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "BC_Bouncer";
+				AnimationName "EXP_NIS_02_bouncer_bouncer";
+				MixerModelName "bouncernis_Face";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "platter";
+				AnimationName "NIS_02_bouncer_platter";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 950;
+				FadeInFrames 25;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_02_bouncer";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 120;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_02_bouncer_01^, 0, 4000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 255;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_02_bouncer_02^, 0, 1500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 307;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_02_bouncer_03^, 0, 5500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 480;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_02_bouncer_04^, 0, 2000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 562;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_02_bouncer_05^, 0, 5250 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 720;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_02_bouncer_06^, 0, 1100 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 8;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "BC_Bouncer";
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1825.69;
+					y 5.63604;
+					z 8.64989;
+				};
+				Facing 210;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Guy";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Girl1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Girl2";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_02_bouncer";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

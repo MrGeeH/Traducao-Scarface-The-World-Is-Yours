@@ -1,0 +1,564 @@
+
+fightBank
+{
+	name "MNIS_S14_1_Edgar_Gets_Away";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S14_1_Edgar_Gets_Away";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 14;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S14_1_Edgar_Gets_Away_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Monterey";
+				TemplateName "ExoticMontereySharkTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Sedan1";
+				TemplateName "SedanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Sedan2";
+				TemplateName "SedanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Sedan3";
+				TemplateName "SedanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "SantaMonica";
+				TemplateName "SantaMonicaTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "Ped1";
+				TemplateName "CharTemp_Busi_Woman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Ped2";
+				TemplateName "CharTemp_Drunk01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Ped3";
+				TemplateName "CharTemp_Hippy";
+			};
+
+			NISResourceLoader
+			{
+				Name "Ped4";
+				TemplateName "CharTemp_Busi_Woman02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Driver1";
+				TemplateName "CharTemp_Old_Female";
+			};
+
+			NISResourceLoader
+			{
+				Name "Driver2";
+				TemplateName "CharTemp_Old_Female";
+			};
+
+			NISResourceLoader
+			{
+				Name "Driver3";
+				TemplateName "CharTemp_Old_Female";
+			};
+
+			NISResourceLoader
+			{
+				Name "Edgar";
+				TemplateName "CharTemp_Diaz";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 36;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 235;
+				FadeInFrames 15;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Monterey";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Sedan1";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Sedan2";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "Sedan3";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "SantaMonica";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Monterey";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Sedan1";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Sedan2";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "Sedan3";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "SantaMonica";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Monterey";
+				AnimationName "PTRN_MNIS_S14_1_Edgar_Gets_Away_Monterey";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Sedan1";
+				AnimationName "PTRN_MNIS_S14_1_Edgar_Gets_Away_Sedan1";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Sedan2";
+				AnimationName "PTRN_MNIS_S14_1_Edgar_Gets_Away_Sedan2";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "Sedan3";
+				AnimationName "PTRN_MNIS_S14_1_Edgar_Gets_Away_Sedan3";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "SantaMonica";
+				AnimationName "PTRN_MNIS_S14_1_Edgar_Gets_Away_SantaMonica";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Edgar";
+
+				Position
+				{
+					x -1641.37;
+					y 5.54079;
+					z -784.22;
+				};
+				Facing 30.7537;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Driver1";
+
+				Position
+				{
+					x -1612.9;
+					y 5.43781;
+					z -778.663;
+				};
+				Facing 131.189;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Driver2";
+
+				Position
+				{
+					x -1681.82;
+					y 5.6024;
+					z -810.473;
+				};
+				Facing 37.2278;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Driver3";
+
+				Position
+				{
+					x -1620.74;
+					y 5.37367;
+					z -776.538;
+				};
+				Facing 124.324;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Ped1";
+
+				Position
+				{
+					x -1639.06;
+					y 5.50514;
+					z -795.964;
+				};
+				Facing -162.037;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Ped2";
+
+				Position
+				{
+					x -1647.88;
+					y 5.51202;
+					z -812.209;
+				};
+				Facing -54.9074;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Ped3";
+
+				Position
+				{
+					x -1644.01;
+					y 5.50893;
+					z -806.546;
+				};
+				Facing 69.9031;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Ped4";
+
+				Position
+				{
+					x -1667.05;
+					y 5.61848;
+					z -822.969;
+				};
+				Facing -142.561;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Edgar";
+				AnimationName "MNIS_S14_1_Edgar_Gets_Away_Edgar";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Ped1";
+				AnimationName "MNIS_S14_1_Edgar_Gets_Away_Ped1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Ped2";
+				AnimationName "MNIS_S14_1_Edgar_Gets_Away_Ped2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Ped3";
+				AnimationName "MNIS_S14_1_Edgar_Gets_Away_Ped3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Ped4";
+				AnimationName "MNIS_S14_1_Edgar_Gets_Away_Ped4";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Driver1";
+				AnimationName "MNIS_S14_1_Edgar_Gets_Away_Driver1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Driver2";
+				AnimationName "MNIS_S14_1_Edgar_Gets_Away_Driver2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Driver3";
+				AnimationName "MNIS_S14_1_Edgar_Gets_Away_Driver3";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 14;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Monterey";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Sedan1";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Sedan2";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "Sedan3";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "SantaMonica";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Edgar";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Ped1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Ped2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Ped3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Ped4";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Driver1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Driver2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Driver3";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};

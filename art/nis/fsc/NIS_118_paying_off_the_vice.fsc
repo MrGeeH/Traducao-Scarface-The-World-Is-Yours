@@ -1,0 +1,389 @@
+
+fightBank
+{
+	name "NIS_118_paying_off_the_vice";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_118_paying_off_the_vice";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis05";
+				CameraAnimationName "CAM_NIS_118_paying_off_the_vice_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "copVan";
+				TemplateName "ShagVanTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "ViceCopChar1";
+				TemplateName "CharTemp_Vice_White";
+			};
+
+			NISResourceLoader
+			{
+				Name "ViceCopChar2";
+				TemplateName "CharTemp_Vice_Black";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 30;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "copVan";
+				VehicleType "Car";
+				VehicleClut 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "ViceCopChar1";
+				newModel "vice1nisDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "ViceCopChar2";
+				newModel "vice2nisDrawable";
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "copVan";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2265.77;
+					y 4.7955;
+					z -1569.81;
+				};
+				Facing 146.84;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "ViceCopChar1";
+
+				Position
+				{
+					x -2264.9;
+					y 4.7955;
+					z -1570.64;
+				};
+				Facing 146.84;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "ViceCopChar2";
+
+				Position
+				{
+					x -2262.06;
+					y 4.91219;
+					z -1572.42;
+				};
+				Facing -33.1604;
+				Clut -1;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "money";
+				CompositeDrawableName "money_root";
+			};
+
+			NISCameraAnimation
+			{
+				CameraAnimationName "CAM_NIS_118_paying_off_the_vice_cam";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_118_paying_off_the_vice_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "ViceCopChar1";
+				AnimationName "NIS_118_paying_off_the_vice_vice1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "ViceCopChar2";
+				AnimationName "NIS_118_paying_off_the_vice_vice2";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "money";
+				AnimationName "NIS_118_paying_off_the_vice_money";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "copVan";
+				AnimationName "NIS_118_paying_off_the_vice_copVan";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_118_paying_off_the_vice_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "ViceCopChar1";
+				AnimationName "EXP_NIS_118_paying_off_the_vice_vice1";
+				MixerModelName "vice1nis_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "ViceCopChar2";
+				AnimationName "EXP_NIS_118_paying_off_the_vice_vice2";
+				MixerModelName "vice2nis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1885;
+				FadeInFrames 25;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_118_paying_off_the_vice";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 100;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_118_paying_off_vice_01^, 0, 1200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 172;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_118_paying_off_vice_02^, 0, 5000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 400;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_118_paying_off_vice_03^, 0, 4500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 570;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_118_paying_off_vice_04^, 0, 3750 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 690;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_118_paying_off_vice_05^, 0, 18000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1440;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_118_paying_off_vice_06^, 0, 4000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1700;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_118_paying_off_vice_07^, 0, 1000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 8;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -2220.57;
+					y 12.6576;
+					z -1655.78;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "ViceCopChar1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "ViceCopChar2";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "copVan";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_118_paying_off_the_vice";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+
+			NISHoldCameraPosition
+			{
+
+				Position
+				{
+					x -2178.82;
+					y 14.8219;
+					z -1729;
+				};
+
+				Direction
+				{
+					x -0.982601;
+					y 0.0568957;
+					z 0.176798;
+				};
+				WorldSpace 0;
+			};
+		};
+	};
+};

@@ -1,0 +1,272 @@
+
+fightBank
+{
+	name "NIS_164_sheffield_boss_setup";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_164_sheffield_boss_setup";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "NIS_164_sheffield_boss_setup";
+				CameraAnimationName "CAM_NIS_164_sheffield_boss_setup_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Sheffield";
+				TemplateName "CharTemp_Sheffield";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 20;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "Sheffield";
+				newModel "sheffieldnisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -12000.9;
+					y 38.1897;
+					z 30.3075;
+				};
+				Facing -22.8883;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Sheffield";
+
+				Position
+				{
+					x -12001.5;
+					y 38.2036;
+					z 31.0973;
+				};
+				Facing -16.0802;
+				Clut -1;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "bazooka";
+				CompositeDrawableName "bazooka";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_164_sheffield_boss_setup_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Sheffield";
+				AnimationName "NIS_164_sheffield_boss_setup_sheffield";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_164_sheffield_boss_setup_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Sheffield";
+				AnimationName "EXP_NIS_164_sheffield_boss_setup_sheffield";
+				MixerModelName "sheffieldnis_Face";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "bazooka";
+				AnimationName "NIS_164_sheffield_boss_setup_bazooka";
+			};
+
+			NISWeaponAttach
+			{
+				CharacterName "MainCharacter";
+				WeaponTemplateName "WeaponTemplateAK47";
+				FrameBegin 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 520;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_164_sheffield_boss_setup";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 120;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_164_sheffield_boss_01^, 0, 3000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 234;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_164_sheffield_boss_02^, 0, 1200);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 288;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_164_sheffield_boss_03^, 0, 5000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 480;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_164_sheffield_boss_04^, 0, 1000);";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -12000.9;
+					y 38.1897;
+					z 30.3075;
+				};
+				Facing 160;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Sheffield";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_164_sheffield_boss_setup";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

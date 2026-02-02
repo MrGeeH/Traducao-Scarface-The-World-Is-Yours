@@ -1,0 +1,559 @@
+
+fightBank
+{
+	name "MNIS_S04_0_Establish_Penthouse";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_S04_0_Establish_Penthouse";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 12;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_S04_0_Establish_Penthouse_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC1";
+				TemplateName "CharTemp_B_Bimbo01";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC2";
+				TemplateName "CharTemp_Yup_Male01";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC3";
+				TemplateName "CharTemp_Young_Female01";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC4";
+				TemplateName "CharTemp_Young_Female02";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC5";
+				TemplateName "CharTemp_Yup_Male02";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC6";
+				TemplateName "CharTemp_B_Bimbo02";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC7";
+				TemplateName "CharTemp_NPC_Sorority";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC8";
+				TemplateName "CharTemp_G_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC9";
+				TemplateName "CharTemp_G_Henchman01";
+			};
+
+			NISResourceLoader
+			{
+				Name "NPC10";
+				TemplateName "CharTemp_Hoe03";
+			};
+
+			NISResourceLoader
+			{
+				Name "Ric";
+				TemplateName "CharTemp_Ricardo";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 36;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 774;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "ElevatorDoors";
+				StateName "idle";
+				FrameBegin 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "ElevatorDoors";
+				StateName "opening";
+				FrameBegin 60;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "ElevatorDoors";
+				StateName "open";
+				FrameBegin 90;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 1224.91;
+					y 114.241;
+					z -806.173;
+				};
+				Facing 131.089;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Ric";
+
+				Position
+				{
+					x 1228.87;
+					y 125.55;
+					z -798.426;
+				};
+				Facing -164.058;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC1";
+
+				Position
+				{
+					x 1223.73;
+					y 118.09;
+					z -802.813;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC2";
+
+				Position
+				{
+					x 1225.06;
+					y 118.076;
+					z -802.65;
+				};
+				Facing -9.06234;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC3";
+
+				Position
+				{
+					x 1222.88;
+					y 119.611;
+					z -796.04;
+				};
+				Facing 165.041;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC4";
+
+				Position
+				{
+					x 1225.96;
+					y 119.486;
+					z -796.917;
+				};
+				Facing 48.6541;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC5";
+
+				Position
+				{
+					x 1223.16;
+					y 119.606;
+					z -793.256;
+				};
+				Facing -76.4697;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC6";
+
+				Position
+				{
+					x 1223.83;
+					y 119.616;
+					z -794.021;
+				};
+				Facing 149.663;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC7";
+
+				Position
+				{
+					x 1224.77;
+					y 119.646;
+					z -794.89;
+				};
+				Facing -54.3112;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC8";
+
+				Position
+				{
+					x 1224.42;
+					y 119.643;
+					z -795.382;
+				};
+				Facing -152.763;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC9";
+
+				Position
+				{
+					x 1221.18;
+					y 119.688;
+					z -794.418;
+				};
+				Facing -46.4849;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "NPC10";
+
+				Position
+				{
+					x 1222.57;
+					y 119.646;
+					z -795.245;
+				};
+				Facing 78.6133;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Ric";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_Ric";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC1";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_NPC1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC2";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_NPC2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC3";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_NPC3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC4";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_NPC4";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC5";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_NPC5";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC6";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_NPC6";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC7";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_NPC7";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC8";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_NPC8";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC9";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_NPC9";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "NPC10";
+				AnimationName "MNIS_S04_0_Establish_Penthouse_NPC10";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_MNIS_S04_0_Establish_Penthouse";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 258;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S04_0_Establish_Penthouse_01^, 0, 2500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 333;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S04_0_Establish_Penthouse_02^, 0, 3400 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 465;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S04_0_Establish_Penthouse_03^, 0, 1700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 540;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\MNIS_S04_0_Establish_Penthouse_04^, 0, 4300 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 15;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "ElevatorDoors";
+				StateName "idle";
+				FrameBegin 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 1223.25;
+					y 114.246;
+					z -805.084;
+				};
+				Facing 114.084;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC4";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC5";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC6";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC7";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC8";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC9";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "NPC10";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Ric";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_MNIS_S04_0_Establish_Penthouse";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

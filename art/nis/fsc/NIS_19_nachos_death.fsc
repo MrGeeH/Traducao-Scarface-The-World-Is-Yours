@@ -1,0 +1,423 @@
+
+fightBank
+{
+	name "NIS_19_nachos_death";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_19_nachos_death";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 4;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis03";
+				CameraAnimationName "CAM_NIS_19_nachos_death_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "nacho";
+				TemplateName "CharTemp_Nacho";
+			};
+
+			NISResourceLoader
+			{
+				Name "cigboat";
+				TemplateName "NachoCigaretteBoatTemplate";
+			};
+
+			NISResourceLoader
+			{
+				Name "hench";
+				TemplateName "CharTemp_N_Henchman02";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 32;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "nacho";
+				newModel "nachonisDrawable";
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "cigboat";
+				VehicleType "Boat";
+				VehicleClut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -3731.74;
+					y 22.85;
+					z -8191.83;
+				};
+				Facing -141.116;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "nacho";
+
+				Position
+				{
+					x -3765.79;
+					y 22.9013;
+					z -8221.37;
+				};
+				Facing -128.014;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "hench";
+
+				Position
+				{
+					x -3732.83;
+					y 22.8209;
+					z -8188.7;
+				};
+				Facing -27.9684;
+				Clut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "cigboat";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "sniper";
+				CompositeDrawableName "sniper_rifle";
+			};
+
+			NISCameraAnimation
+			{
+				CameraAnimationName "CAM_NIS_19_nachos_death_cam";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_19_nachos_death_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "nacho";
+				AnimationName "NIS_19_nachos_death_nacho";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "hench";
+				AnimationName "NIS_19_nachos_death_hench";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_19_nachos_death_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "nacho";
+				AnimationName "EXP_NIS_19_nachos_death_nacho";
+				MixerModelName "nachonis_Face";
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Splash";
+				StatePropTemplateName "fx_splash";
+
+				Position
+				{
+					x -3771.85;
+					y 0.133;
+					z -8226;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 940;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Splash";
+				StateName "idle";
+				FrameBegin 940;
+			};
+
+			NISStatePropSpawn
+			{
+				StatePropName "Splash";
+				StatePropTemplateName "fx_splash";
+
+				Position
+				{
+					x -3768.2;
+					y 0.133;
+					z -8224.4;
+				};
+
+				Direction
+				{
+					x 0;
+					y 0;
+					z 1;
+				};
+				FrameBegin 1035;
+			};
+
+			NISStatePropState
+			{
+				StatePropName "Splash";
+				StateName "idle";
+				FrameBegin 1035;
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "cigboat";
+				AnimationName "NIS_19_nachos_death_boat";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "sniper";
+				AnimationName "NIS_19_nachos_death_gun";
+			};
+
+			NISFade
+			{
+				FrameBegin 120;
+				FadeInFrames 2;
+				DurationFrames 2;
+				FadeOutFrames 2;
+				Red 255;
+				Green 255;
+				Blue 255;
+			};
+
+			NISFade
+			{
+				FrameBegin 165;
+				FadeInFrames 2;
+				DurationFrames 2;
+				FadeOutFrames 2;
+				Red 255;
+				Green 255;
+				Blue 255;
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 1127;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_19_nachos_death";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 165;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_19_nachos_death_01^, 0, 3300 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 255;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_19_nachos_death_02^, 0, 5500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 428;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_19_nachos_death_03^, 0, 9000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 705;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_19_nachos_death_04^, 0, 6200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1035;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_19_nachos_death_06^, 0, 3500 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 7;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -3765.44;
+					y 22.8836;
+					z -8224.05;
+				};
+				Facing 55;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "nacho";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "hench";
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "cigboat";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_19_nachos_death";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

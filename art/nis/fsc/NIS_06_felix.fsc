@@ -1,0 +1,324 @@
+
+fightBank
+{
+	name "NIS_06_felix";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_06_felix";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis06";
+				CameraAnimationName "CAM_nis_06_felix_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Felixnis";
+				TemplateName "CharTemp_Felix";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 29;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "Felixnis";
+				newModel "felixnisDrawable";
+			};
+
+			NISCameraAnimation
+			{
+				CameraAnimationName "CAM_nis_06_felix_cam";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -890.019;
+					y 7.997;
+					z 452.694;
+				};
+				Facing 43.7857;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Felixnis";
+
+				Position
+				{
+					x -890.019;
+					y 7.99696;
+					z 452.694;
+				};
+				Facing 27.6121;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_06_felix_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Felixnis";
+				AnimationName "NIS_06_felix_felix";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_06_felix_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Felixnis";
+				AnimationName "EXP_NIS_06_felix_felix";
+				MixerModelName "felixnis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 2740;
+				FadeInFrames 25;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_06_felix";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 35;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_01^, 0, 1500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 105;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_02^, 0, 2500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 195;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_03^, 0, 1400 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 240;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_04^, 0, 2200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 322;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_05^, 0, 3000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 420;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_06^, 0, 8500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 683;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_07^, 0, 1700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 750;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_08^, 0, 11000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1095;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_09^, 0, 1400 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1125;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_10^, 0, 22000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1773;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_11^, 0, 5000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1950;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_12^, 0, 2400 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 2085;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_13^, 0, 9000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 2379;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_14^, 0, 9500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 2640;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_06_felix_15^, 0, 1600 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -891.971;
+					y 7.99696;
+					z 451.464;
+				};
+				Facing 95;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Felixnis";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_06_felix";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

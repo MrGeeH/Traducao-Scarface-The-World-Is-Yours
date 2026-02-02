@@ -1,0 +1,253 @@
+
+fightBank
+{
+	name "NIS_166_gaspar_boss_setup";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_166_gaspar_boss_setup";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "NIS_166_gaspar_boss_setup";
+				CameraAnimationName "CAM_NIS_166_gaspar_boss_setup_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Gaspar";
+				TemplateName "CharTemp_Gaspar";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 17;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "Gaspar";
+				newModel "gasparnisDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -12000.4;
+					y 32.1648;
+					z -19.7909;
+				};
+				Facing -180;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Gaspar";
+
+				Position
+				{
+					x -11991.5;
+					y 36.3727;
+					z -23.8195;
+				};
+				Facing -180;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_166_gaspar_boss_setup_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Gaspar";
+				AnimationName "NIS_166_gaspar_boss_setup_gaspar";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_166_gaspar_boss_setup_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Gaspar";
+				AnimationName "EXP_NIS_166_gaspar_boss_setup_gaspar";
+				MixerModelName "gasparnis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 560;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_166_gaspar_boss_setup";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 20;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_166_gaspar_boss_01^, 0, 3000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 111;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_166_gaspar_boss_02^, 0, 2000);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 180;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_166_gaspar_boss_03^, 0, 7700);";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 417;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_166_gaspar_boss_04^, 0, 4200);";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -12000.4;
+					y 32.1648;
+					z -19.7909;
+				};
+				Facing -75;
+				Clut -1;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Gaspar";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_166_gaspar_boss_setup";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

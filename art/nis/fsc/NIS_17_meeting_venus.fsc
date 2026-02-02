@@ -1,0 +1,350 @@
+
+fightBank
+{
+	name "NIS_17_meeting_venus";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_17_meeting_venus";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 2;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "nis17";
+				CameraAnimationName "CAM_NIS_17_meeting_venus_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x -1173.75;
+					y 0.065;
+					z -10095.3;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Venus";
+				TemplateName "CharTemp_Venus";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 31;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "Venus";
+				newModel "venusnisDrawable";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "cup";
+				CompositeDrawableName "venuscup";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "card";
+				CompositeDrawableName "namecard";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1173.22;
+					y 4.02236;
+					z -10096;
+				};
+				Facing -9.954;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Venus";
+
+				Position
+				{
+					x -1173.46;
+					y 3.9755;
+					z -10096;
+				};
+				Facing -10.041;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_17_meeting_venus_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Venus";
+				AnimationName "NIS_17_meeting_venus_venus";
+			};
+
+			NISCameraAnimation
+			{
+				CameraAnimationName "CAM_NIS_17_meeting_venus_cam";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_17_meeting_venus_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Venus";
+				AnimationName "EXP_NIS_17_meeting_venus_venus";
+				MixerModelName "venusnis_Face";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "cup";
+				AnimationName "NIS_17_meeting_venus_cup";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "card";
+				AnimationName "NIS_17_meeting_venus_card";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 2328;
+				FadeInFrames 25;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_17_meeting_venus";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 90;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_01^, 0, 1500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 140;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_02^, 0, 8500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 435;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_03^, 0, 3200 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 552;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_04^, 0, 10000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 870;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_05^, 0, 7400 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1095;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_06^, 0, 12000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1470;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_07^, 0, 1800 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1508;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_08^, 0, 7700 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1749;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_09^, 0, 3500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1842;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_10^, 0, 1500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 1890;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_11^, 0, 5800 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 2070;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_12^, 0, 6000 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 2238;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_17_meeting_venus_13^, 0, 3000 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 6;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Venus";
+
+				Position
+				{
+					x -1174;
+					y 3.9842;
+					z -10096;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x -1173.22;
+					y 4.02236;
+					z -10096;
+				};
+				Facing 85;
+				Clut -1;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_17_meeting_venus";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Venus";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

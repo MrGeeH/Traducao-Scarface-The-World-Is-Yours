@@ -1,0 +1,285 @@
+
+fightBank
+{
+	name "NIS_23_chop_shop";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "NIS_23_chop_shop";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 3;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "CAM_NIS_23_chop_shop";
+				CameraAnimationName "CAM_NIS_23_chop_shop_cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Logan";
+				TemplateName "CharTemp_Logan";
+			};
+
+			NISResourceLoader
+			{
+				Name "truckone";
+				TemplateName "delivery_vanTemplate";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 19;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISSwapModel
+			{
+				Character "Logan";
+				newModel "logannisDrawable";
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tonynisHawaiianDrawable";
+			};
+
+			NISActivateVehicle
+			{
+				VehicleName "truckone";
+				VehicleType "Car";
+				VehicleClut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Logan";
+
+				Position
+				{
+					x 138.061;
+					y 3.8597;
+					z -5.8764;
+				};
+				Facing -13.014;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 137.975;
+					y 3.72;
+					z -5.7749;
+				};
+				Facing -13.0138;
+				Clut -1;
+			};
+
+			NISObjectPosition
+			{
+				FrameBegin 0;
+				ObjectName "truckone";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "NIS_23_chop_shop_tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Logan";
+				AnimationName "NIS_23_chop_shop_logan";
+			};
+
+			NISVehicleAnimation
+			{
+				VehicleName "truckone";
+				AnimationName "NIS_23_chop_shop_truck1";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "EXP_NIS_23_chop_shop_tony";
+				MixerModelName "tonynisHawaiian_Face";
+			};
+
+			NISExpAnimation
+			{
+				CharacterName "Logan";
+				AnimationName "EXP_NIS_23_chop_shop_logan";
+				MixerModelName "logannis_Face";
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 30;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 420;
+				FadeInFrames 25;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_NIS_23_chop_shop";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 78;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_23_chop_shop_01^, 0, 2400 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 138;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_23_chop_shop_02^, 0, 5500 );";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 294;
+				ScriptFunctionCall "SubtitleManager_LocalisedDialogueEvent( ^nis\\\\NIS_23_chop_shop_03^, 0, 3200 );";
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 6;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSwapModel
+			{
+				Character "MainCharacter";
+				newModel "tony_hawaiianDrawable";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Logan";
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 138.274;
+					y 3.52876;
+					z -6.00184;
+				};
+				Facing 165;
+				Clut -1;
+			};
+
+			NISDeleteScriptObject
+			{
+				Name "truckone";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_NIS_23_chop_shop";
+			};
+
+			NISScriptFunctionCallTrack
+			{
+				FrameBegin 0;
+				ScriptFunctionCall "SubtitleManager_ClearDialogueEvents();";
+			};
+		};
+	};
+};

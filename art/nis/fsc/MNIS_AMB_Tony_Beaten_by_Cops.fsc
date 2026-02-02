@@ -1,0 +1,290 @@
+
+fightBank
+{
+	name "MNIS_AMB_Tony_Beaten_by_Cops";
+	branchCount 1;
+
+	conditionGroup
+	{
+		conditionCount 0;
+	};
+
+	fightBank
+	{
+		name "MNIS_AMB_Tony_Beaten_by_Cops";
+		branchCount 3;
+
+		conditionGroup
+		{
+			conditionCount 0;
+		};
+
+		fightNode
+		{
+			name "init";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequenceCue
+			{
+				SoundName "";
+				CameraAnimationName "CAM_MNIS_AMB_Tony_Beaten_by_Cops_Cam";
+				FrameBegin 0;
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop1";
+				TemplateName "CharTemp_Miami_Cop01";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop2";
+				TemplateName "CharTemp_Miami_Cop02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop3";
+				TemplateName "CharTemp_Miami_Cop02";
+			};
+
+			NISResourceLoader
+			{
+				Name "Cop4";
+				TemplateName "CharTemp_Miami_Cop01";
+			};
+		};
+
+		fightNode
+		{
+			name "start";
+			trackCount 18;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISSequencePlay
+			{
+			};
+
+			NISFade
+			{
+				FrameBegin 0;
+				FadeInFrames 0;
+				DurationFrames 0;
+				FadeOutFrames 15;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISFade
+			{
+				FrameBegin 733;
+				FadeInFrames 30;
+				DurationFrames 0;
+				FadeOutFrames 0;
+				Red 0;
+				Green 0;
+				Blue 0;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "MainCharacter";
+
+				Position
+				{
+					x 0;
+					y 0.1;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop1";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop2";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop3";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterPosition
+			{
+				CharacterName "Cop4";
+
+				Position
+				{
+					x 0;
+					y 0;
+					z 0;
+				};
+				Facing 0;
+				Clut -1;
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "MainCharacter";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Cops_Tony";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop1";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Cops_Cop1";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop2";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Cops_Cop2";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop3";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Cops_Cop3";
+			};
+
+			NISCharacterAnimation
+			{
+				CharacterName "Cop4";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Cops_Cop4";
+			};
+
+			NISRenderableTrack
+			{
+				RenderableName "Baton";
+				CompositeDrawableName "baton";
+			};
+
+			NISRenderableAnimationTrack
+			{
+				RenderableName "Baton";
+				AnimationName "MNIS_AMB_Tony_Beaten_by_Cops_Baton";
+			};
+
+			NISCharacterDamage
+			{
+				CharacterName "MainCharacter";
+				JointName "";
+				Damage 0.25;
+				FrameBegin 150;
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 1;
+				mixName "duck_cinematics";
+			};
+
+			sequence
+			{
+				branch "../end";
+				priority 1;
+
+				conditionGroup
+				{
+					conditionCount 0;
+				};
+			};
+		};
+
+		fightNode
+		{
+			name "end";
+			trackCount 5;
+			branchCount 0;
+
+			conditionGroup
+			{
+				conditionCount 0;
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop1";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop2";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop3";
+			};
+
+			NISDeleteCharacter
+			{
+				CharacterName "Cop4";
+			};
+
+			SoundFade
+			{
+				TimeBegin 0;
+				fadeTime 500;
+				isFadeIn 0;
+				mixName "duck_cinematics";
+			};
+		};
+	};
+};
